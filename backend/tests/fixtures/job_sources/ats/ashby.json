@@ -1,0 +1,53 @@
+{
+  "jobs": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "title": "Solutions Consultant",
+      "department": "Sales",
+      "team": "Sales",
+      "employmentType": "FullTime",
+      "location": "New York City",
+      "secondaryLocations": [],
+      "publishedAt": "2026-05-31T15:33:30.171+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Hybrid",
+      "address": {
+        "postalAddress": {
+          "addressRegion": "New York",
+          "addressCountry": "United States",
+          "addressLocality": "New York City"
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/acme-corp/00000000-0000-4000-8000-000000000001",
+      "applyUrl": "https://jobs.ashbyhq.com/acme-corp/00000000-0000-4000-8000-000000000001/application",
+      "descriptionHtml": "<p>Example job description.</p>",
+      "descriptionPlain": "Example job description."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "title": "Account Executive",
+      "department": "Sales",
+      "team": "Sales",
+      "employmentType": "FullTime",
+      "location": "New York City",
+      "secondaryLocations": [],
+      "publishedAt": "2026-06-11T20:35:53.826+00:00",
+      "isListed": true,
+      "isRemote": false,
+      "workplaceType": "OnSite",
+      "address": {
+        "postalAddress": {
+          "addressRegion": "New York",
+          "addressCountry": "United States",
+          "addressLocality": "New York City"
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/acme-corp/00000000-0000-4000-8000-000000000002",
+      "applyUrl": "https://jobs.ashbyhq.com/acme-corp/00000000-0000-4000-8000-000000000002/application",
+      "descriptionHtml": "<p>Example job description.</p>",
+      "descriptionPlain": "Example job description."
+    }
+  ],
+  "apiVersion": "1"
+}

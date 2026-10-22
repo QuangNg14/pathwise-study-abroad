@@ -1,0 +1,39 @@
+{
+  "total": 2,
+  "jobPostings": [
+    {
+      "title": "Graduate Assistant, Chemistry",
+      "externalPath": "/job/MAIN-CAMPUS/Graduate-Assistant--Chemistry_R_00000001",
+      "locationsText": "MAIN CAMPUS",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+        "R_00000001",
+        "Department of Chemistry"
+      ]
+    },
+    {
+      "title": "Recreation Attendant",
+      "externalPath": "/job/MAIN-CAMPUS/Recreation-Attendant_R_00000002",
+      "locationsText": "MAIN CAMPUS",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+        "R_00000002",
+        "Recreation Center"
+      ]
+    }
+  ],
+  "facets": [
+    {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Category",
+      "values": [
+        {
+          "descriptor": "Student",
+          "id": "00000000000000000000000000000001",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "userAuthenticated": false
+}

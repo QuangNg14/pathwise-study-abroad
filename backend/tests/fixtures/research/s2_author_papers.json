@@ -1,0 +1,154 @@
+{
+ "offset": 0,
+ "next": 5,
+ "data": [
+  {
+   "paperId": "18fc339162145cae44ef368e2f0ee6316b56ed32",
+   "externalIds": {
+    "ArXiv": "2610.07766",
+    "CorpusId": 292663616
+   },
+   "url": "https://www.semanticscholar.org/paper/18fc339162145cae44ef368e2f0ee6316b56ed32",
+   "title": "OTel: Open Telco AI Datasets, Benchmarks, and Models",
+   "venue": "",
+   "year": 2026,
+   "publicationDate": "2026-10-06",
+   "authors": [
+    {
+     "authorId": "90000023",
+     "name": "Fasabri Tariquil"
+    },
+    {
+     "authorId": "90000018",
+     "name": "G. Dasalo"
+    },
+    {
+     "authorId": "90000010",
+     "name": "K. Catengar"
+    },
+    {
+     "authorId": "90000033",
+     "name": "Razobri Panogar"
+    }
+   ],
+   "abstract": "Synthetic abstract text for tests."
+  },
+  {
+   "paperId": "8807edd284498c52ce7d6911626e5af0a9608868",
+   "externalIds": {
+    "ArXiv": "2610.10478",
+    "CorpusId": 292700738
+   },
+   "url": "https://www.semanticscholar.org/paper/8807edd284498c52ce7d6911626e5af0a9608868",
+   "title": "Before They Can Solve: Predicting Post-Training Coding-Agent Performance from Base Models",
+   "venue": "",
+   "year": 2026,
+   "publicationDate": "2026-10-07",
+   "authors": [
+    {
+     "authorId": "90000022",
+     "name": "Takator Yu"
+    },
+    {
+     "authorId": "90000009",
+     "name": "A. Babexvel"
+    },
+    {
+     "authorId": "90000019",
+     "name": "Katenquil Banoven"
+    },
+    {
+     "authorId": "90000024",
+     "name": "Jagarno Waosmel"
+    }
+   ],
+   "abstract": "Synthetic abstract text for tests."
+  },
+  {
+   "paperId": "e3cd15b0d413b0cacb35ee08414ef517dc9b36ad",
+   "externalIds": {
+    "ArXiv": "2605.28975",
+    "DBLP": "journals/corr/abs-2605-28975",
+    "DOI": "10.48550/arXiv.2605.28975",
+    "CorpusId": 288741875
+   },
+   "url": "https://www.semanticscholar.org/paper/e3cd15b0d413b0cacb35ee08414ef517dc9b36ad",
+   "title": "A Training-Time Diagnostic for Generalization via the Log-Alignment Ratio",
+   "venue": "arXiv.org",
+   "year": 2026,
+   "publicationDate": "2026-05-27",
+   "authors": [
+    {
+     "authorId": "90000017",
+     "name": "Aaosdal Sabrigar"
+    },
+    {
+     "authorId": "90000031",
+     "name": "Aatorphi Vanora"
+    }
+   ],
+   "abstract": "Synthetic abstract text for tests."
+  },
+  {
+   "paperId": "fcf48e3be4357eaa6b1cde19b257b828243db038",
+   "externalIds": {
+    "CorpusId": 260442859
+   },
+   "url": "https://www.semanticscholar.org/paper/fcf48e3be4357eaa6b1cde19b257b828243db038",
+   "title": "Leave Graphs Alone: Addressing Over-Squashing without Rewiring",
+   "venue": "",
+   "year": 2022,
+   "publicationDate": null,
+   "authors": [
+    {
+     "authorId": "90000006",
+     "name": "Maquilsa Malunlun"
+    },
+    {
+     "authorId": "90000025",
+     "name": "Aarilo Tarivel"
+    },
+    {
+     "authorId": "90000003",
+     "name": "D. Ratentor"
+    },
+    {
+     "authorId": "90000028",
+     "name": "A. Savenri"
+    }
+   ],
+   "abstract": null
+  },
+  {
+   "paperId": "1bed6b9ae03ec26bbb7b30f2605223d5c5a80f56",
+   "externalIds": {
+    "DOI": "10.18653/v1/2021.calcs-1",
+    "CorpusId": 262562015
+   },
+   "url": "https://www.semanticscholar.org/paper/1bed6b9ae03ec26bbb7b30f2605223d5c5a80f56",
+   "title": "Proceedings of the Fifth Workshop on Computational Approaches to Linguistic Code-Switching",
+   "venue": "",
+   "year": 2021,
+   "publicationDate": null,
+   "authors": [
+    {
+     "authorId": "90000026",
+     "name": "Kadunbex Badaldun"
+    },
+    {
+     "authorId": "90000021",
+     "name": "Pabrios Babexri"
+    },
+    {
+     "authorId": "90000016",
+     "name": "M. Faphibex"
+    },
+    {
+     "authorId": "90000020",
+     "name": "Pakari Kaosbri"
+    }
+   ],
+   "abstract": "Synthetic abstract text for tests."
+  }
+ ]
+}

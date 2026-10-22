@@ -1,0 +1,494 @@
+{
+ "meta": {
+  "count": 559,
+  "page": 1,
+  "per_page": 25,
+  "groups_count": null
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W7214795440",
+   "doi": "https://doi.org/10.1145/3837123",
+   "display_name": "SCOUT: Coupling-Free Bounds for Trillion-Scale Top-k Retrieval in Sparse Tensor Factorization",
+   "publication_year": 2026,
+   "publication_date": "2026-09-24",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1145/3837123",
+    "source": {
+     "id": "https://openalex.org/S4387289859",
+     "display_name": "Proceedings of the ACM on Management of Data",
+     "issn_l": "2836-6573",
+     "issn": [
+      "2836-6573"
+     ]
+    }
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A9000000028",
+      "display_name": "Jazori Jasaos",
+      "orcid": "https://orcid.org/0000-0009-0000-0058"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193352282",
+       "display_name": "Daegu Gyeongbuk Institute of Science and Technology",
+       "country_code": "KR"
+      }
+     ],
+     "raw_author_name": "Jazori Jasaos"
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A9000000011",
+      "display_name": "Hagarzo Yadunvel",
+      "orcid": "https://orcid.org/0000-0009-0000-0023"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I157725225",
+       "display_name": "University of Illinois Urbana-Champaign",
+       "country_code": "US"
+      }
+     ],
+     "raw_author_name": "Hagarzo Yadunvel"
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A9000000014",
+      "display_name": "Raralo Qacorphi",
+      "orcid": "https://orcid.org/0000-0009-0000-0162"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I157725225",
+       "display_name": "University of Illinois Urbana-Champaign",
+       "country_code": "US"
+      }
+     ],
+     "raw_author_name": "Raralo Qacorphi"
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A9000000021",
+      "display_name": "Yaquilven Xacoros",
+      "orcid": "https://orcid.org/0000-0009-0000-0138"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210114444",
+       "display_name": "Meta (United States)",
+       "country_code": "US"
+      }
+     ],
+     "raw_author_name": "Yaquilven Xacoros"
+    }
+   ],
+   "abstract_inverted_index": {
+    "Ranked": [
+     0
+    ],
+    "retrieval": [
+     1
+    ],
+    "over": [
+     2
+    ],
+    "massive": [
+     3
+    ],
+    "candidate": [
+     4
+    ],
+    "pools": [
+     5
+    ],
+    "is": [
+     6
+    ],
+    "a": [
+     7,
+     17
+    ],
+    "common": [
+     8
+    ],
+    "problem": [
+     9
+    ],
+    "in": [
+     10
+    ],
+    "search": [
+     11
+    ],
+    "systems.": [
+     12
+    ],
+    "This": [
+     13
+    ],
+    "synthetic": [
+     14
+    ],
+    "abstract": [
+     15
+    ],
+    "describes": [
+     16
+    ],
+    "toy": [
+     18
+    ],
+    "method": [
+     19
+    ],
+    "that": [
+     20
+    ],
+    "prunes": [
+     21
+    ],
+    "low": [
+     22
+    ],
+    "scoring": [
+     23
+    ],
+    "candidates": [
+     24
+    ],
+    "early,": [
+     25
+    ],
+    "reports": [
+     26
+    ],
+    "placeholder": [
+     27
+    ],
+    "results": [
+     28
+    ],
+    "on": [
+     29
+    ],
+    "an": [
+     30
+    ],
+    "invented": [
+     31
+    ],
+    "benchmark,": [
+     32
+    ],
+    "and": [
+     33
+    ],
+    "exists": [
+     34
+    ],
+    "only": [
+     35
+    ],
+    "as": [
+     36
+    ],
+    "test": [
+     37
+    ],
+    "data.": [
+     38
+    ]
+   },
+   "locations": [
+    {
+     "landing_page_url": "https://doi.org/10.1145/3837123"
+    }
+   ],
+   "type": "article"
+  },
+  {
+   "id": "https://openalex.org/W7204519077",
+   "doi": "https://doi.org/10.1007/978-981-92-1926-1_50",
+   "display_name": "Correction to: Data Science: Foundations and Applications",
+   "publication_year": 2026,
+   "publication_date": "2026-08-28",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1007/978-981-92-1926-1_50",
+    "source": {
+     "id": "https://openalex.org/S106296714",
+     "display_name": "Lecture notes in computer science",
+     "issn_l": "0302-9743",
+     "issn": [
+      "0302-9743",
+      "1611-3349"
+     ]
+    }
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A9000000020",
+      "display_name": "Racorka Cacormar Walunmar",
+      "orcid": "https://orcid.org/0000-0009-0000-0031"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I200769079",
+       "display_name": "Hong Kong University of Science and Technology",
+       "country_code": "HK"
+      }
+     ],
+     "raw_author_name": "Racorka Cacormar Walunmar"
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A9000000025",
+      "display_name": "Haphibex Tadalvel",
+      "orcid": "https://orcid.org/0000-0009-0000-0154"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I157725225",
+       "display_name": "University of Illinois Urbana-Champaign",
+       "country_code": "US"
+      }
+     ],
+     "raw_author_name": "Haphibex Tadalvel"
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A9000000043",
+      "display_name": "Hafenvel Lu",
+      "orcid": null
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I891191580",
+       "display_name": "Aalborg University",
+       "country_code": "DK"
+      }
+     ],
+     "raw_author_name": "Hafenvel Lu"
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A9000000026",
+      "display_name": "Jalunos Tanosa Kasalo",
+      "orcid": "https://orcid.org/0000-0009-0000-0090"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I200769079",
+       "display_name": "Hong Kong University of Science and Technology",
+       "country_code": "HK"
+      }
+     ],
+     "raw_author_name": "Jalunos Kasalo"
+    }
+   ],
+   "abstract_inverted_index": {},
+   "locations": [
+    {
+     "landing_page_url": "https://doi.org/10.1007/978-981-92-1926-1_50"
+    }
+   ],
+   "type": "erratum"
+  },
+  {
+   "id": "https://openalex.org/W7196967924",
+   "doi": "https://doi.org/10.1145/3770855.3816476",
+   "display_name": "A Hands-on Tutorial for Diffusion Language Models with dLLM",
+   "publication_year": 2026,
+   "publication_date": "2026-08-07",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1145/3770855.3816476",
+    "source": {
+     "id": "https://openalex.org/S4363608767",
+     "display_name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+     "issn_l": null,
+     "issn": null
+    }
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A9000000041",
+      "display_name": "Zaosno Zakasa",
+      "orcid": "https://orcid.org/0000-0009-0000-0170"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I95457486",
+       "display_name": "University of California, Berkeley",
+       "country_code": "US"
+      }
+     ],
+     "raw_author_name": "Zaosno Zakasa"
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A9000000042",
+      "display_name": "Latorlun Cadungar",
+      "orcid": "https://orcid.org/0000-0009-0000-0189"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I157725225",
+       "display_name": "University of Illinois Urbana-Champaign",
+       "country_code": "US"
+      }
+     ],
+     "raw_author_name": "Latorlun Cadungar"
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A9000000025",
+      "display_name": "Haphibex Tadalvel",
+      "orcid": "https://orcid.org/0000-0009-0000-0154"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I157725225",
+       "display_name": "University of Illinois Urbana-Champaign",
+       "country_code": "US"
+      }
+     ],
+     "raw_author_name": "Haphibex Tadalvel"
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A9000000008",
+      "display_name": "Dagartor Xarivel Sacormar",
+      "orcid": "https://orcid.org/0000-0009-0000-0066"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I95457486",
+       "display_name": "University of California, Berkeley",
+       "country_code": "US"
+      }
+     ],
+     "raw_author_name": "Dagartor Sacormar"
+    }
+   ],
+   "abstract_inverted_index": {
+    "This": [
+     0
+    ],
+    "synthetic": [
+     1
+    ],
+    "abstract": [
+     2
+    ],
+    "stands": [
+     3
+    ],
+    "in": [
+     4
+    ],
+    "for": [
+     5,
+     25
+    ],
+    "a": [
+     6,
+     11
+    ],
+    "tutorial": [
+     7
+    ],
+    "description.": [
+     8
+    ],
+    "It": [
+     9
+    ],
+    "outlines": [
+     10
+    ],
+    "fictional": [
+     12
+    ],
+    "hands-on": [
+     13
+    ],
+    "session": [
+     14
+    ],
+    "about": [
+     15
+    ],
+    "building": [
+     16
+    ],
+    "small": [
+     17
+    ],
+    "language": [
+     18
+    ],
+    "model": [
+     19
+    ],
+    "pipelines,": [
+     20
+    ],
+    "lists": [
+     21
+    ],
+    "invented": [
+     22
+    ],
+    "learning": [
+     23
+    ],
+    "goals": [
+     24
+    ],
+    "attendees,": [
+     26
+    ],
+    "and": [
+     27
+    ],
+    "exists": [
+     28
+    ],
+    "only": [
+     29
+    ],
+    "as": [
+     30
+    ],
+    "test": [
+     31
+    ],
+    "data.": [
+     32
+    ]
+   },
+   "locations": [
+    {
+     "landing_page_url": "https://doi.org/10.1145/3770855.3816476"
+    }
+   ],
+   "type": "conference-paper"
+  }
+ ]
+}

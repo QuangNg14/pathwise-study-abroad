@@ -1,0 +1,786 @@
+{
+ "_note": "Live Crossref and OpenAlex payloads (trimmed) behind three demo regressions, recorded 2026-10-18: an arXiv id that OpenAlex merged into a 2025 re-posting, an ACL Anthology venue cited by its acronym, and a fabricated reference whose Crossref query failed with HTTP 400 because of an unknown select field.",
+ "refs": {
+  "vaswani": "Vanora, A., Satorlo, N., ... Pabrivel, I. (2017). Attention is all you need. arXiv:1706.03762.",
+  "tran": "Tacoros, M. A., & Le, H. (2022). Cross-lingual transfer for Vietnamese legal question answering with graph neural retrievers. Journal of Asian Language Processing, 14(2), 55-71."
+ },
+ "crossref_select_error": {
+  "status": "failed",
+  "message-type": "validation-failure",
+  "message": [
+   {
+    "type": "select-not-available",
+    "value": "subtype",
+    "message": "Select 'subtype' specified but there is no such select for this route. Valid selects for this route are: abstract, URL, resource, member, posted, score, created, degree, update-policy, short-title, license, ISSN, container-title, issued, update-to, issue, prefix, approved, indexed, article-number, clinical-trial-number, accepted, author, group-title, DOI, is-referenced-by-count, updated-by, event, chair, standards-body, original-title, funder, translator, published, archive, published-print, alternative-id, subject, subtitle, published-online, publisher-location, content-domain, reference, title, link, type, publisher, volume, references-count, ISBN, issn-type, assertion, deposited, page, contributor, content-created, short-container-title, relation, editor"
+   }
+  ]
+ },
+ "crossref_valid_selects": [
+  "DOI",
+  "ISBN",
+  "ISSN",
+  "URL",
+  "abstract",
+  "accepted",
+  "alternative-id",
+  "approved",
+  "archive",
+  "article-number",
+  "assertion",
+  "author",
+  "chair",
+  "clinical-trial-number",
+  "container-title",
+  "content-created",
+  "content-domain",
+  "contributor",
+  "created",
+  "degree",
+  "deposited",
+  "editor",
+  "event",
+  "funder",
+  "group-title",
+  "indexed",
+  "is-referenced-by-count",
+  "issn-type",
+  "issue",
+  "issued",
+  "license",
+  "link",
+  "member",
+  "original-title",
+  "page",
+  "posted",
+  "prefix",
+  "published",
+  "published-online",
+  "published-print",
+  "publisher",
+  "publisher-location",
+  "reference",
+  "references-count",
+  "relation",
+  "resource",
+  "score",
+  "short-container-title",
+  "short-title",
+  "standards-body",
+  "subject",
+  "subtitle",
+  "title",
+  "translator",
+  "type",
+  "update-policy",
+  "update-to",
+  "updated-by",
+  "volume"
+ ],
+ "openalex_attention": {
+  "id": "https://openalex.org/W2626778328",
+  "doi": "https://doi.org/10.65215/2q58a426",
+  "display_name": "Attention Is All You Need",
+  "publication_year": 2025,
+  "publication_date": "2025-08-23",
+  "type": "preprint",
+  "is_retracted": false,
+  "primary_location": {
+   "source": null
+  },
+  "authorships": [
+   {
+    "author": {
+     "id": "https://openalex.org/A9000000037",
+     "display_name": "Aatorphi Vanora"
+    },
+    "institutions": []
+   },
+   {
+    "author": {
+     "id": "https://openalex.org/A9000000009",
+     "display_name": "Namarquil Satorlo"
+    },
+    "institutions": []
+   },
+   {
+    "author": {
+     "id": "https://openalex.org/A9000000002",
+     "display_name": "Navenmar Paduncor"
+    },
+    "institutions": []
+   },
+   {
+    "author": {
+     "id": "https://openalex.org/A9000000012",
+     "display_name": "Japhivel Uadalsa"
+    },
+    "institutions": []
+   },
+   {
+    "author": {
+     "id": "https://openalex.org/A9000000013",
+     "display_name": "Ladalmel Jadunlo"
+    },
+    "institutions": []
+   },
+   {
+    "author": {
+     "id": "https://openalex.org/A9000000027",
+     "display_name": "Aalobex N. Gatenquil"
+    },
+    "institutions": []
+   },
+   {
+    "author": {
+     "id": "https://openalex.org/A9000000016",
+     "display_name": "Ładunven Kazoven"
+    },
+    "institutions": []
+   },
+   {
+    "author": {
+     "id": "https://openalex.org/A9000000019",
+     "display_name": "Iaraphi Pabrivel"
+    },
+    "institutions": []
+   }
+  ],
+  "locations": [
+   {
+    "landing_page_url": "https://doi.org/10.65215/2q58a426"
+   },
+   {
+    "landing_page_url": "https://doi.org/10.65215/ctdc8e75"
+   },
+   {
+    "landing_page_url": "https://doi.org/10.65215/mdcm8z23"
+   },
+   {
+    "landing_page_url": "https://doi.org/10.65215/ne77pf66"
+   },
+   {
+    "landing_page_url": "https://doi.org/10.65215/nxvz2v36"
+   },
+   {
+    "landing_page_url": "https://doi.org/10.65215/pc26a033"
+   },
+   {
+    "landing_page_url": "https://doi.org/10.65215/r5bs2d54"
+   },
+   {
+    "landing_page_url": "https://doi.org/10.65215/ysbyhc05"
+   },
+   {
+    "landing_page_url": "http://arxiv.org/abs/1706.03762"
+   },
+   {
+    "landing_page_url": "https://doi.org/10.48550/arxiv.1706.03762"
+   },
+   {
+    "landing_page_url": "https://arxiv.org/pdf/1706.03762v5"
+   }
+  ]
+ },
+ "crossref_attention_repost": {
+  "DOI": "10.65215/2q58a426",
+  "title": [
+   "Attention Is All You Need"
+  ],
+  "author": [
+   {
+    "given": "Aatorphi",
+    "family": "Vanora"
+   },
+   {
+    "given": "Namarquil",
+    "family": "Satorlo"
+   },
+   {
+    "given": "Navenmar",
+    "family": "Paduncor"
+   },
+   {
+    "given": "Japhivel",
+    "family": "Uadalsa"
+   },
+   {
+    "given": "Ladalmel",
+    "family": "Jadunlo"
+   },
+   {
+    "given": "Aalobex",
+    "family": "N.Gatenquil"
+   },
+   {
+    "given": "Lanora",
+    "family": "Kazoven"
+   },
+   {
+    "given": "Iaraphi",
+    "family": "Pabrivel"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     23
+    ]
+   ]
+  },
+  "type": "posted-content",
+  "relation": {
+   "is-version-of": [
+    {
+     "id-type": "doi",
+     "id": "10.65215/r5bs2d54",
+     "asserted-by": "subject"
+    }
+   ]
+  }
+ },
+ "crossref_query_vaswani": [
+  {
+   "DOI": "10.65215/pc26a033",
+   "title": [
+    "Attention Is All You Need"
+   ],
+   "author": [
+    {
+     "given": "Aatorphi",
+     "family": "Vanora"
+    },
+    {
+     "given": "Namarquil",
+     "family": "Satorlo"
+    },
+    {
+     "given": "Navenmar",
+     "family": "Paduncor"
+    },
+    {
+     "given": "Japhivel",
+     "family": "Uadalsa"
+    },
+    {
+     "given": "Ladalmel",
+     "family": "Jadunlo"
+    },
+    {
+     "given": "Aalobex",
+     "family": "N.Gatenquil"
+    },
+    {
+     "given": "Lanora",
+     "family": "Kazoven"
+    },
+    {
+     "given": "Iaraphi",
+     "family": "Pabrivel"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      8,
+      23
+     ]
+    ]
+   },
+   "type": "posted-content",
+   "relation": {
+    "is-version-of": [
+     {
+      "id-type": "doi",
+      "id": "10.65215/r5bs2d54",
+      "asserted-by": "subject"
+     }
+    ]
+   }
+  },
+  {
+   "DOI": "10.65215/ysbyhc05",
+   "title": [
+    "Attention Is All You Need"
+   ],
+   "author": [
+    {
+     "given": "Aatorphi",
+     "family": "Vanora"
+    },
+    {
+     "given": "Namarquil",
+     "family": "Satorlo"
+    },
+    {
+     "given": "Navenmar",
+     "family": "Paduncor"
+    },
+    {
+     "given": "Japhivel",
+     "family": "Uadalsa"
+    },
+    {
+     "given": "Ladalmel",
+     "family": "Jadunlo"
+    },
+    {
+     "given": "Aalobex",
+     "family": "N.Gatenquil"
+    },
+    {
+     "given": "Lanora",
+     "family": "Kazoven"
+    },
+    {
+     "given": "Iaraphi",
+     "family": "Pabrivel"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      8,
+      23
+     ]
+    ]
+   },
+   "type": "posted-content",
+   "relation": {
+    "is-version-of": [
+     {
+      "id-type": "doi",
+      "id": "10.65215/r5bs2d54",
+      "asserted-by": "subject"
+     }
+    ]
+   }
+  },
+  {
+   "DOI": "10.65215/r5bs2d54",
+   "title": [
+    "Attention Is All You Need"
+   ],
+   "author": [
+    {
+     "given": "Aatorphi",
+     "family": "Vanora"
+    },
+    {
+     "given": "Namarquil",
+     "family": "Satorlo"
+    },
+    {
+     "given": "Navenmar",
+     "family": "Paduncor"
+    },
+    {
+     "given": "Japhivel",
+     "family": "Uadalsa"
+    },
+    {
+     "given": "Ladalmel",
+     "family": "Jadunlo"
+    },
+    {
+     "given": "Aalobex",
+     "family": "N.Gatenquil"
+    },
+    {
+     "given": "Lanora",
+     "family": "Kazoven"
+    },
+    {
+     "given": "Iaraphi",
+     "family": "Pabrivel"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      11,
+      13
+     ]
+    ]
+   },
+   "type": "posted-content",
+   "relation": {
+    "has-version": [
+     {
+      "id-type": "doi",
+      "id": "10.65215/nxvz2v36",
+      "asserted-by": "object"
+     },
+     {
+      "id-type": "doi",
+      "id": "10.65215/ysbyhc05",
+      "asserted-by": "object"
+     },
+     {
+      "id-type": "doi",
+      "id": "10.65215/pc26a033",
+      "asserted-by": "object"
+     },
+     {
+      "id-type": "doi",
+      "id": "10.65215/mdcm8z23",
+      "asserted-by": "object"
+     },
+     {
+      "id-type": "doi",
+      "id": "10.65215/ctdc8e75",
+      "asserted-by": "object"
+     },
+     {
+      "id-type": "doi",
+      "id": "10.65215/ne77pf66",
+      "asserted-by": "object"
+     },
+     {
+      "id-type": "doi",
+      "id": "10.65215/2q58a426",
+      "asserted-by": "object"
+     }
+    ]
+   }
+  }
+ ],
+ "crossref_bert": {
+  "DOI": "10.18653/v1/n19-1423",
+  "title": [
+   "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+  ],
+  "author": [
+   {
+    "given": "Jafenquil",
+    "family": "Dadunos"
+   },
+   {
+    "given": "Maralo",
+    "family": "Catorfen"
+   },
+   {
+    "given": "Karidal",
+    "family": "Labexcor"
+   },
+   {
+    "given": "Kazodun",
+    "family": "Tavenbri"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": [
+   "Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)"
+  ],
+  "type": "proceedings-article"
+ },
+ "crossref_query_tran": [
+  {
+   "DOI": "10.1145/979872.979874",
+   "title": [
+    "Hindi-english cross-lingual question-answering system"
+   ],
+   "author": [
+    {
+     "given": "Saveltor",
+     "family": "Sarigar"
+    },
+    {
+     "given": "Rasadun",
+     "family": "Gaosdal"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2003,
+      9
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2003,
+      9
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2003,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "ACM Transactions on Asian Language Information Processing"
+   ],
+   "short-container-title": [
+    "ACM Transactions on Asian Language Information Processing"
+   ],
+   "type": "journal-article",
+   "ISSN": [
+    "1530-0226",
+    "1558-3430"
+   ]
+  },
+  {
+   "DOI": "10.18653/v1/w16-1403",
+   "title": [
+    "Cross-Lingual Question Answering Using Common Semantic Space"
+   ],
+   "author": [
+    {
+     "given": "Aatorfen",
+     "family": "Pafensa Badalgar Vasazo"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2016
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2016
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of TextGraphs-10: the Workshop on Graph-based Methods for\n          Natural Language Processing"
+   ],
+   "type": "proceedings-article"
+  },
+  {
+   "DOI": "10.1109/ialp.2009.39",
+   "title": [
+    "An Experimental Study of Vietnamese Question Answering System"
+   ],
+   "author": [
+    {
+     "given": "Vu Mazono",
+     "family": "Tacoros"
+    },
+    {
+     "given": "Vaquilos Dadalmel",
+     "family": "Nadalno"
+    },
+    {
+     "given": "Oaphimel Talora",
+     "family": "Tacoros"
+    },
+    {
+     "given": "Uaphiphi Tasavel Talora",
+     "family": "Pamelri"
+    },
+    {
+     "given": "Tatenmel Qaphino",
+     "family": "Ha"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2009,
+      12
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2009,
+      12
+     ]
+    ]
+   },
+   "container-title": [
+    "2009 International Conference on Asian Language Processing"
+   ],
+   "type": "proceedings-article"
+  }
+ ],
+ "openalex_search_tran": [
+  {
+   "id": "https://openalex.org/W4405621421",
+   "doi": "https://doi.org/10.48550/arxiv.2408.11942",
+   "display_name": "What are the limits of cross-lingual dense passage retrieval for low-resource languages?",
+   "publication_year": 2024,
+   "publication_date": "2024-08-21",
+   "type": "preprint",
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv (Cornell University)",
+     "issn": [
+      "2331-8422"
+     ]
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A9000000036",
+      "display_name": "Javeldun Wu"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A9000000029",
+      "display_name": "Zaphiven Ragarlun"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A9000000039",
+      "display_name": "Satenlun Vamelmel"
+     },
+     "institutions": []
+    }
+   ],
+   "locations": [
+    {
+     "landing_page_url": "http://arxiv.org/abs/2408.11942"
+    },
+    {
+     "landing_page_url": "https://doi.org/10.48550/arxiv.2408.11942"
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4412888809",
+   "doi": "https://doi.org/10.18653/v1/2025.findings-acl.74",
+   "display_name": "AQuAECHR: Attributed Question Answering for European Court of Human Rights",
+   "publication_year": 2025,
+   "publication_date": "2025-01-01",
+   "type": "conference-paper",
+   "is_retracted": false,
+   "primary_location": {
+    "source": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A9000000040",
+      "display_name": "Kanoquil Q. Wafenno"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A9000000003",
+      "display_name": "Samarvel T.y.s.s"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A9000000018",
+      "display_name": "Oabridal Iadalgar"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A9000000001",
+      "display_name": "Mamarsa Gabribex"
+     },
+     "institutions": []
+    }
+   ],
+   "locations": [
+    {
+     "landing_page_url": "https://doi.org/10.18653/v1/2025.findings-acl.74"
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4281886798",
+   "doi": "https://doi.org/10.48550/arxiv.2205.12456",
+   "display_name": "Investigating Information Inconsistency in Multilingual Open-Domain Question Answering",
+   "publication_year": 2022,
+   "publication_date": "2022-05-25",
+   "type": "preprint",
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv (Cornell University)",
+     "issn": [
+      "2331-8422"
+     ]
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A9000000022",
+      "display_name": "Sanophi Paradal"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A9000000038",
+      "display_name": "Hagarcor An"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A9000000035",
+      "display_name": "Yafengar Yaphika"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A9000000024",
+      "display_name": "Sakaquil Habrisa"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A9000000023",
+      "display_name": "Mazovel Gafenfen"
+     },
+     "institutions": []
+    }
+   ],
+   "locations": [
+    {
+     "landing_page_url": "http://arxiv.org/abs/2205.12456"
+    },
+    {
+     "landing_page_url": "https://doi.org/10.48550/arxiv.2205.12456"
+    }
+   ]
+  }
+ ]
+}

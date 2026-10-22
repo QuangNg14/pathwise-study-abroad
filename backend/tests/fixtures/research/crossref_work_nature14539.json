@@ -1,0 +1,75 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message": {
+  "DOI": "10.1038/nature14539",
+  "title": [
+   "Deep learning"
+  ],
+  "author": [
+   {
+    "given": "Yacorbex",
+    "family": "Lavencor",
+    "sequence": "first"
+   },
+   {
+    "given": "Yacorlun",
+    "family": "Baosven",
+    "sequence": "additional"
+   },
+   {
+    "given": "Gatenos",
+    "family": "Hamello",
+    "sequence": "additional"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     5,
+     27
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2015,
+     5,
+     28
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2015,
+     5,
+     27
+    ]
+   ]
+  },
+  "container-title": [
+   "Nature"
+  ],
+  "short-container-title": [
+   "Nature"
+  ],
+  "type": "journal-article",
+  "ISSN": [
+   "0028-0836",
+   "1476-4687"
+  ],
+  "relation": {
+   "has-review": [
+    {
+     "id-type": "doi",
+     "id": "10.3410/f.725516248.793534414",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "URL": "https://doi.org/10.1038/nature14539"
+ }
+}

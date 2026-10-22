@@ -1,0 +1,66 @@
+{
+  "name": "Example Inc",
+  "description": null,
+  "jobs": [
+    {
+      "title": "ML Engineer",
+      "shortcode": "EXAMPLE0001",
+      "code": "",
+      "employment_type": "Full-time",
+      "telecommuting": false,
+      "department": null,
+      "url": "https://apply.workable.com/j/EXAMPLE0001",
+      "shortlink": "https://apply.workable.com/j/EXAMPLE0001",
+      "application_url": "https://apply.workable.com/j/EXAMPLE0001/apply",
+      "published_on": "2026-08-21",
+      "created_at": "2026-08-21",
+      "country": "United States",
+      "city": "Springfield",
+      "state": "Example State",
+      "education": "Bachelor's Degree",
+      "experience": "",
+      "function": "",
+      "industry": "",
+      "locations": [
+        {
+          "country": "United States",
+          "countryCode": "US",
+          "city": "Springfield",
+          "region": "Example State",
+          "hidden": false
+        }
+      ],
+      "description": "<p>Example job description.</p>"
+    },
+    {
+      "title": "API Architect",
+      "shortcode": "EXAMPLE0002",
+      "code": "",
+      "employment_type": "Full-time",
+      "telecommuting": false,
+      "department": "Platform",
+      "url": "https://apply.workable.com/j/EXAMPLE0002",
+      "shortlink": "https://apply.workable.com/j/EXAMPLE0002",
+      "application_url": "https://apply.workable.com/j/EXAMPLE0002/apply",
+      "published_on": "2026-08-31",
+      "created_at": "2026-08-31",
+      "country": "United States",
+      "city": "Springfield",
+      "state": "Example State",
+      "education": "Bachelor's Degree",
+      "experience": "",
+      "function": "",
+      "industry": "",
+      "locations": [
+        {
+          "country": "United States",
+          "countryCode": "US",
+          "city": "Springfield",
+          "region": "Example State",
+          "hidden": false
+        }
+      ],
+      "description": "<p>Example job description.</p>"
+    }
+  ]
+}

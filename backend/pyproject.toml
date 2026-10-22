@@ -1,0 +1,95 @@
+[project]
+name = "resume-ai-backend"
+version = "0.1.0"
+description = "Resume Intelligence Platform — FastAPI backend"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "gunicorn>=23.0.0",
+    "sqlalchemy[asyncio]>=2.0.36",
+    "asyncpg>=0.30.0",
+    "alembic>=1.14.0",
+    "psycopg2-binary>=2.9.10",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.6.0",
+    "pyjwt>=2.15.0",
+    "httpx>=0.28.0",
+    "anthropic>=0.40.0",
+    "pymupdf>=1.25.0",
+    "pgvector>=0.3.6",
+    "python-multipart>=0.0.20",
+    "stripe>=11.0.0",
+    "boto3>=1.35.0",
+    "openai>=1.55.0",
+    "python-docx>=1.1.0",
+    "supabase>=2.0.0",
+    "pymongo>=4.17.0",
+    "sentry-sdk[fastapi]>=2.0.0",
+    "python-json-logger>=3.0.0",
+    "slowapi>=0.1.9",
+    "azure-storage-blob>=12.31.0",
+    "azure-identity>=1.26.0",
+    "pyyaml>=6.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# Tell hatchling where the package lives (directory is `app/`, not `resume_ai_backend/`)
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+    "pytest-cov>=6.0.0",
+    "ruff>=0.8.0",
+    "mypy>=1.13.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = ["alembic/"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP"]
+ignore = ["N805", "UP007", "UP042", "N811", "UP045"]
+
+[tool.ruff.lint.per-file-ignores]
+"app/ai/prompts/*.py" = ["E501"]
+"app/services/document_parser.py" = ["E501"]
+"app/utils/year_level.py" = ["E501"]
+"scripts/*.py" = ["E501", "E402", "E702", "E701", "E722", "E741", "F841", "F403", "N806"]
+"app/services/interview_service.py" = ["E501", "E741"]
+"app/services/learning_service.py" = ["E501"]
+"app/services/verification_service.py" = ["E501"]
+"app/services/export_service.py" = ["E501"]
+"app/api/interviews.py" = ["E501"]
+"app/api/resume_profiles.py" = ["E501"]
+"app/api/v5_job_search.py" = ["E501"]
+"app/api/v6_library.py" = ["E501"]
+"app/models/resume_profile.py" = ["E501"]
+"app/models/job.py" = ["E501"]
+"app/models/v5_job_search.py" = ["E501"]
+"app/models/v6_content.py" = ["E501"]
+"app/models/interview_session.py" = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = false
+ignore_missing_imports = true
+exclude = ["alembic/"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+markers = [
+    "integration: needs a migrated local Postgres (INTEGRATION_DATABASE_URL); see docs/TESTING.md",
+]

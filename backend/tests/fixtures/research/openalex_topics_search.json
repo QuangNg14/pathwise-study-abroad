@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "count": 4,
+  "page": 1,
+  "per_page": 5,
+  "groups_count": null
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/T11273",
+   "display_name": "Advanced Graph Neural Networks",
+   "description": "Synthetic abstract text for tests.",
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/link-prediction",
+     "display_name": "link prediction",
+     "score": 0.4189
+    },
+    {
+     "id": "https://openalex.org/keywords/node-classification",
+     "display_name": "node classification",
+     "score": 0.6954
+    },
+    {
+     "id": "https://openalex.org/keywords/graph-representation-learning",
+     "display_name": "graph representation learning",
+     "score": 0.6343
+    }
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/T11273",
+    "wikipedia": "https://en.wikipedia.org/wiki/Graph_neural_network"
+   },
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   },
+   "relevance_score": 72339.05,
+   "works_count": 36049,
+   "cited_by_count": 679112,
+   "works_api_url": "https://api.openalex.org/works?filter=topics.id:T11273",
+   "updated_date": "2026-10-18T03:01:31",
+   "created_date": "2024-01-23T15:27:10"
+  },
+  {
+   "id": "https://openalex.org/T11344",
+   "display_name": "Traffic Prediction and Management Techniques",
+   "description": "Synthetic abstract text for tests.",
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/traffic-flow-prediction",
+     "display_name": "traffic flow prediction",
+     "score": 0.7019
+    },
+    {
+     "id": "https://openalex.org/keywords/traffic-forecasting",
+     "display_name": "traffic prediction",
+     "score": 0.3155
+    },
+    {
+     "id": "https://openalex.org/keywords/short-term-traffic-forecasting",
+     "display_name": "short-term traffic forecasting",
+     "score": 0.8691
+    }
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/T11344",
+    "wikipedia": "https://en.wikipedia.org/wiki/Traffic_flow_prediction"
+   },
+   "subfield": {
+    "id": "https://openalex.org/subfields/2215",
+    "display_name": "Building and Construction"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   },
+   "relevance_score": 3560.3616,
+   "works_count": 29087,
+   "cited_by_count": 417845,
+   "works_api_url": "https://api.openalex.org/works?filter=topics.id:T11344",
+   "updated_date": "2026-10-18T03:01:31",
+   "created_date": "2024-01-23T15:27:10"
+  },
+  {
+   "id": "https://openalex.org/T11714",
+   "display_name": "Multimodal Machine Learning Applications",
+   "description": "Synthetic abstract text for tests.",
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/vision-language-models",
+     "display_name": "vision-language models",
+     "score": 0.4098
+    },
+    {
+     "id": "https://openalex.org/keywords/multimodal-large-language-models",
+     "display_name": "multimodal large language models",
+     "score": 0.4881
+    },
+    {
+     "id": "https://openalex.org/keywords/image-captioning",
+     "display_name": "image captioning",
+     "score": 0.6741
+    }
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/T11714",
+    "wikipedia": "https://en.wikipedia.org/wiki/Visual_question_answering"
+   },
+   "subfield": {
+    "id": "https://openalex.org/subfields/1707",
+    "display_name": "Computer Vision and Pattern Recognition"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   },
+   "relevance_score": 2858.163,
+   "works_count": 66333,
+   "cited_by_count": 733682,
+   "works_api_url": "https://api.openalex.org/works?filter=topics.id:T11714",
+   "updated_date": "2026-10-18T03:01:31",
+   "created_date": "2024-01-23T15:27:11"
+  },
+  {
+   "id": "https://openalex.org/T13083",
+   "display_name": "Advanced Text Analysis Techniques",
+   "description": "Synthetic abstract text for tests.",
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/text-summarization",
+     "display_name": "text summarization",
+     "score": 0.4345
+    },
+    {
+     "id": "https://openalex.org/keywords/keyword-extraction",
+     "display_name": "keyword extraction",
+     "score": 0.4046
+    },
+    {
+     "id": "https://openalex.org/keywords/extractive-summarization",
+     "display_name": "extractive summarization",
+     "score": 0.6757
+    }
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/T13083",
+    "wikipedia": "https://en.wikipedia.org/wiki/Keyword_extraction"
+   },
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   },
+   "relevance_score": 1893.2596,
+   "works_count": 27714,
+   "cited_by_count": 279499,
+   "works_api_url": "https://api.openalex.org/works?filter=topics.id:T13083",
+   "updated_date": "2026-10-18T03:01:31",
+   "created_date": "2024-01-23T15:27:16"
+  }
+ ]
+}

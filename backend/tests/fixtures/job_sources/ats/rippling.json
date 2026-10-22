@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "00000000-0000-4000-8000-000000000021",
+    "name": "Structural Engineer",
+    "department": {
+      "id": "Engineering",
+      "label": "Engineering"
+    },
+    "url": "https://ats.rippling.com/example-co/jobs/00000000-0000-4000-8000-000000000021",
+    "workLocation": {
+      "label": "Springfield, USA",
+      "id": "Springfield, USA"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000022",
+    "name": "Applications Engineer",
+    "department": {
+      "id": "Engineering",
+      "label": "Engineering"
+    },
+    "url": "https://ats.rippling.com/example-co/jobs/00000000-0000-4000-8000-000000000022",
+    "workLocation": {
+      "label": "Shelbyville, USA",
+      "id": "Shelbyville, USA"
+    }
+  }
+]

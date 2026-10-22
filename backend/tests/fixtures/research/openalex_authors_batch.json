@@ -1,0 +1,250 @@
+{
+ "meta": {
+  "count": 2,
+  "page": 1,
+  "per_page": 50,
+  "groups_count": null
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/A9000000025",
+   "display_name": "Haphibex Tadalvel",
+   "orcid": "https://orcid.org/0000-0009-0000-0154",
+   "last_known_institutions": [
+    {
+     "id": "https://openalex.org/I157725225",
+     "ror": "https://ror.org/047426m28",
+     "display_name": "University of Illinois Urbana-Champaign",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I157725225"
+     ]
+    }
+   ],
+   "summary_stats": {
+    "2yr_mean_citedness": 5.7481481481481485,
+    "h_index": 63,
+    "i10_index": 236
+   },
+   "works_count": 559,
+   "cited_by_count": 18647,
+   "counts_by_year": [
+    {
+     "year": 2004,
+     "works_count": 6
+    },
+    {
+     "year": 2005,
+     "works_count": 10
+    },
+    {
+     "year": 2006,
+     "works_count": 5
+    },
+    {
+     "year": 2007,
+     "works_count": 3
+    },
+    {
+     "year": 2008,
+     "works_count": 7
+    },
+    {
+     "year": 2009,
+     "works_count": 6
+    },
+    {
+     "year": 2010,
+     "works_count": 7
+    },
+    {
+     "year": 2011,
+     "works_count": 13
+    },
+    {
+     "year": 2012,
+     "works_count": 21
+    },
+    {
+     "year": 2013,
+     "works_count": 15
+    },
+    {
+     "year": 2014,
+     "works_count": 21
+    },
+    {
+     "year": 2015,
+     "works_count": 28
+    },
+    {
+     "year": 2016,
+     "works_count": 25
+    },
+    {
+     "year": 2017,
+     "works_count": 27
+    },
+    {
+     "year": 2018,
+     "works_count": 29
+    },
+    {
+     "year": 2019,
+     "works_count": 26
+    },
+    {
+     "year": 2020,
+     "works_count": 33
+    },
+    {
+     "year": 2021,
+     "works_count": 38
+    },
+    {
+     "year": 2022,
+     "works_count": 57
+    },
+    {
+     "year": 2023,
+     "works_count": 47
+    },
+    {
+     "year": 2024,
+     "works_count": 48
+    },
+    {
+     "year": 2025,
+     "works_count": 43
+    },
+    {
+     "year": 2026,
+     "works_count": 44
+    }
+   ],
+   "topics": [
+    {
+     "id": "https://openalex.org/T10064",
+     "display_name": "Complex Network Analysis Techniques",
+     "count": 197
+    },
+    {
+     "id": "https://openalex.org/T11273",
+     "display_name": "Advanced Graph Neural Networks",
+     "count": 169
+    },
+    {
+     "id": "https://openalex.org/T12292",
+     "display_name": "Graph Theory and Algorithms",
+     "count": 163
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/A9000000030",
+   "display_name": "Xariri Lavelbex",
+   "orcid": "https://orcid.org/0000-0009-0000-012X",
+   "last_known_institutions": [
+    {
+     "id": "https://openalex.org/I135310074",
+     "ror": "https://ror.org/01y2jtd41",
+     "display_name": "University of Wisconsin–Madison",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I135310074"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I161318765",
+     "ror": "https://ror.org/046rm7j60",
+     "display_name": "University of California, Los Angeles",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I161318765"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I205237279",
+     "ror": "https://ror.org/01y1kjr75",
+     "display_name": "Nankai University",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I205237279"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I32971472",
+     "ror": "https://ror.org/03v76x132",
+     "display_name": "Yale University",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I32971472"
+     ]
+    }
+   ],
+   "summary_stats": {
+    "2yr_mean_citedness": 6.233695652173913,
+    "h_index": 30,
+    "i10_index": 68
+   },
+   "works_count": 253,
+   "cited_by_count": 2904,
+   "counts_by_year": [
+    {
+     "year": 2019,
+     "works_count": 2
+    },
+    {
+     "year": 2020,
+     "works_count": 1
+    },
+    {
+     "year": 2021,
+     "works_count": 13
+    },
+    {
+     "year": 2022,
+     "works_count": 17
+    },
+    {
+     "year": 2023,
+     "works_count": 36
+    },
+    {
+     "year": 2024,
+     "works_count": 53
+    },
+    {
+     "year": 2025,
+     "works_count": 67
+    },
+    {
+     "year": 2026,
+     "works_count": 64
+    }
+   ],
+   "topics": [
+    {
+     "id": "https://openalex.org/T11273",
+     "display_name": "Advanced Graph Neural Networks",
+     "count": 82
+    },
+    {
+     "id": "https://openalex.org/T11307",
+     "display_name": "Domain Adaptation and Few-Shot Learning",
+     "count": 53
+    },
+    {
+     "id": "https://openalex.org/T12292",
+     "display_name": "Graph Theory and Algorithms",
+     "count": 51
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+[
+  {
+    "additionalPlain": "Example job description.",
+    "additional": "<p>Example job description.</p>",
+    "categories": {
+      "commitment": "Regular Salaried",
+      "department": "Operations",
+      "location": "Springfield",
+      "team": "Human Resources",
+      "allLocations": [
+        "Springfield"
+      ]
+    },
+    "createdAt": 1790180661645,
+    "descriptionPlain": "Example job description.",
+    "description": "<p>Example job description.</p>",
+    "id": "00000000-0000-4000-8000-000000000011",
+    "lists": [
+      {
+        "text": "Requirements:",
+        "content": "<li>Example requirement.</li>"
+      },
+      {
+        "text": "Benefits:",
+        "content": "<li>Example benefit.</li>"
+      }
+    ],
+    "text": "HR Advisor",
+    "country": "US",
+    "workplaceType": "onsite",
+    "opening": "Example job description.",
+    "openingPlain": "Example job description.",
+    "descriptionBody": "Example job description.",
+    "descriptionBodyPlain": "Example job description.",
+    "hostedUrl": "https://jobs.lever.co/example-co/00000000-0000-4000-8000-000000000011",
+    "applyUrl": "https://jobs.lever.co/example-co/00000000-0000-4000-8000-000000000011/apply"
+  },
+  {
+    "additionalPlain": "Example job description.",
+    "additional": "<p>Example job description.</p>",
+    "categories": {
+      "commitment": "Regular Hourly",
+      "department": "Operations",
+      "location": "Shelbyville",
+      "team": "Maintenance",
+      "allLocations": [
+        "Shelbyville",
+        "Springfield"
+      ]
+    },
+    "createdAt": 1720876672112,
+    "descriptionPlain": "Example job description.",
+    "description": "<p>Example job description.</p>",
+    "id": "00000000-0000-4000-8000-000000000012",
+    "lists": [
+      {
+        "text": "Requirements:",
+        "content": "<li>Example requirement.</li>"
+      },
+      {
+        "text": "Benefits:",
+        "content": "<li>Example benefit.</li>"
+      }
+    ],
+    "text": "Maintenance Technician",
+    "country": "US",
+    "workplaceType": "onsite",
+    "opening": "Example job description.",
+    "openingPlain": "Example job description.",
+    "descriptionBody": "Example job description.",
+    "descriptionBodyPlain": "Example job description.",
+    "hostedUrl": "https://jobs.lever.co/example-co/00000000-0000-4000-8000-000000000012",
+    "applyUrl": "https://jobs.lever.co/example-co/00000000-0000-4000-8000-000000000012/apply"
+  }
+]

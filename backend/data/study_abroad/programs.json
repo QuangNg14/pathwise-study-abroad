@@ -1,0 +1,330 @@
+[
+  {
+    "institution": "New York University",
+    "level": "master",
+    "name": "MS in Computer Science (Tandon School of Engineering)",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall priority", "deadline": null, "rule": "December 1 priority deadline for full-time MS (year not stated on the page). Check the official page."}
+    ],
+    "url": "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines",
+    "source_url": "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines"
+  },
+  {
+    "institution": "Northeastern University",
+    "level": "master",
+    "name": "MS in Computer Science (Khoury College)",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall 2027 (international applicants outside the US)", "deadline": "2027-06-15"},
+      {"name": "Fall 2027 (international applicants in the US)", "deadline": "2027-07-01"}
+    ],
+    "url": "https://www.khoury.northeastern.edu/programs/computer-science-ms/",
+    "source_url": "https://www.khoury.northeastern.edu/programs/computer-science-ms/"
+  },
+  {
+    "institution": "Columbia University",
+    "level": "master",
+    "name": "MS in Computer Science",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall", "deadline": null, "rule": "Priority January 15, final February 15 (year not stated on the page). Check the official page."}
+    ],
+    "url": "https://www.cs.columbia.edu/education/admissions/",
+    "source_url": "https://www.cs.columbia.edu/education/admissions/"
+  },
+  {
+    "institution": "Arizona State University",
+    "level": "master",
+    "name": "MS / MCS in Computer Science",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall", "deadline": null, "rule": "Deadline not confirmed for this cycle. Check the official page."}
+    ],
+    "url": "https://scai.engineering.asu.edu/graduate-computer-science/",
+    "source_url": "https://scai.engineering.asu.edu/graduate-computer-science/"
+  },
+  {
+    "institution": "University of Southern California",
+    "level": "master",
+    "name": "MS in Computer Science (Viterbi School of Engineering)",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": "not_required",
+    "rounds": [
+      {"name": "Fall 2027", "deadline": null, "rule": "Fall 2027 applications are open; deadlines are listed on each program page. Check the official page."}
+    ],
+    "url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/computer-science/",
+    "source_url": "https://viterbigradadmission.usc.edu/programs/masters/apply/ready-to-apply/"
+  },
+  {
+    "institution": "University of Illinois Urbana-Champaign",
+    "level": "master",
+    "name": "Master of Computer Science (MCS)",
+    "field": "Computer Science",
+    "track": "professional",
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall", "deadline": null, "rule": "Deadlines differ by program and track. Check the official page."}
+    ],
+    "url": "https://siebelschool.illinois.edu/admissions/graduate",
+    "source_url": "https://siebelschool.illinois.edu/admissions/graduate"
+  },
+  {
+    "institution": "University of North Texas",
+    "level": "master",
+    "name": "MS in Computer Science",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall", "deadline": null, "rule": "Priority (funding) January 15; international final May 15 (year not stated on the page). Check the official page."}
+    ],
+    "url": "https://engineering.unt.edu/cse/graduate/admissions.html",
+    "source_url": "https://engineering.unt.edu/cse/graduate/admissions.html"
+  },
+  {
+    "institution": "Purdue University",
+    "level": "master",
+    "name": "MS in Computer Science",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall 2027", "deadline": "2026-12-01"}
+    ],
+    "url": "https://www.cs.purdue.edu/graduate/admission/steps.html",
+    "source_url": "https://www.cs.purdue.edu/graduate/admission/steps.html"
+  },
+  {
+    "institution": "Boston University",
+    "level": "master",
+    "name": "MS in Computer Science",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall", "deadline": null, "rule": "Deadline not confirmed for this cycle. Check the official page."}
+    ],
+    "url": "https://www.bu.edu/cs/masters/admissions/",
+    "source_url": "https://www.bu.edu/cs/masters/admissions/"
+  },
+  {
+    "institution": "University of California, Berkeley",
+    "level": "master",
+    "name": "Master of Engineering (MEng) in EECS",
+    "field": "Electrical Engineering and Computer Sciences",
+    "track": "professional",
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall 2027", "deadline": "2027-01-06"}
+    ],
+    "url": "https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/",
+    "source_url": "https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/"
+  },
+  {
+    "institution": "University of Michigan",
+    "level": "master",
+    "name": "MS in Computer Science and Engineering",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall", "deadline": null, "rule": "Deadline not confirmed for this cycle. Check the official page."}
+    ],
+    "url": "https://cse.engin.umich.edu/academics/graduate/admissions/",
+    "source_url": "https://cse.engin.umich.edu/academics/graduate/admissions/"
+  },
+  {
+    "institution": "University of Washington",
+    "level": "master",
+    "name": "Professional Master's Program (PMP) in Computer Science and Engineering",
+    "field": "Computer Science",
+    "track": "professional",
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Winter 2027 start", "deadline": "2026-11-02"},
+      {"name": "Autumn start", "deadline": null, "rule": "July 1 for the autumn start. Check the official page."}
+    ],
+    "url": "https://www.cs.washington.edu/academics/graduate/pmp/admissions/",
+    "source_url": "https://www.cs.washington.edu/academics/graduate/pmp/admissions/"
+  },
+  {
+    "institution": "Johns Hopkins University",
+    "level": "master",
+    "name": "MSE in Computer Science",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall", "deadline": null, "rule": "Deadline not confirmed for this cycle. Check the official page."}
+    ],
+    "url": "https://engineering.jhu.edu/admissions/graduate-admissions/full-time-programs/how-to-apply/application-deadlines/",
+    "source_url": "https://engineering.jhu.edu/admissions/graduate-admissions/full-time-programs/how-to-apply/application-deadlines/"
+  },
+  {
+    "institution": "University of California, Los Angeles",
+    "level": "master",
+    "name": "MS in Computer Science",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall", "deadline": null, "rule": "December 15 (year not stated on the page). Check the official page."}
+    ],
+    "url": "https://www.cs.ucla.edu/graduate-admissions/",
+    "source_url": "https://www.cs.ucla.edu/graduate-admissions/"
+  },
+  {
+    "institution": "University of California San Diego",
+    "level": "master",
+    "name": "MS in Computer Science and Engineering",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": "not_required",
+    "rounds": [
+      {"name": "Fall 2027", "deadline": "2026-12-16"}
+    ],
+    "url": "https://cse.ucsd.edu/graduate/admissions",
+    "source_url": "https://cse.ucsd.edu/graduate/admissions"
+  },
+  {
+    "institution": "Carnegie Mellon University",
+    "level": "master",
+    "name": "School of Computer Science master's programs",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall 2027 early deadline", "deadline": "2026-11-18"},
+      {"name": "Fall 2027 final deadline", "deadline": "2026-12-09"}
+    ],
+    "url": "https://www.cs.cmu.edu/academics/graduate-admissions",
+    "source_url": "https://www.cs.cmu.edu/academics/graduate-admissions"
+  },
+  {
+    "institution": "Stanford University",
+    "level": "master",
+    "name": "MS in Computer Science",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Autumn 2027", "deadline": "2026-12-08"}
+    ],
+    "url": "https://www.cs.stanford.edu/admissions-graduate-application-deadlines",
+    "source_url": "https://www.cs.stanford.edu/admissions-graduate-application-deadlines"
+  },
+  {
+    "institution": "Georgia Institute of Technology",
+    "level": "master",
+    "name": "MS in Computer Science",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall", "deadline": null, "rule": "Deadline not confirmed for this cycle. Check the official page."}
+    ],
+    "url": "https://www.cc.gatech.edu/degree-programs/master-science-computer-science",
+    "source_url": "https://www.cc.gatech.edu/degree-programs/master-science-computer-science"
+  },
+  {
+    "institution": "The University of Texas at Austin",
+    "level": "master",
+    "name": "MS in Computer Science",
+    "field": "Computer Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall", "deadline": null, "rule": "Deadline not confirmed for this cycle. Check the official page."}
+    ],
+    "url": "https://www.cs.utexas.edu/graduate/prospective-students/apply",
+    "source_url": "https://www.cs.utexas.edu/graduate/prospective-students/apply"
+  },
+  {
+    "institution": "Cornell University",
+    "level": "master",
+    "name": "Master of Engineering, Cornell Tech (New York City)",
+    "field": "Computer Science",
+    "track": "professional",
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall 2027 priority", "deadline": "2026-12-01"},
+      {"name": "Fall 2027 round 2", "deadline": "2027-01-26"},
+      {"name": "Fall 2027 rolling", "deadline": "2027-04-01"}
+    ],
+    "url": "https://tech.cornell.edu/admissions/meng-application/",
+    "source_url": "https://tech.cornell.edu/admissions/meng-application/"
+  },
+  {
+    "institution": "Harvard University",
+    "level": "master",
+    "name": "SM in Data Science (John A. Paulson School of Engineering and Applied Sciences)",
+    "field": "Data Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall", "deadline": null, "rule": "December 1 for master's applicants; the page shows an inconsistent year. Check the official page."}
+    ],
+    "url": "https://seas.harvard.edu/prospective-students/prospective-graduate-students/how-apply",
+    "source_url": "https://seas.harvard.edu/prospective-students/prospective-graduate-students/how-apply"
+  },
+  {
+    "institution": "Northwestern University",
+    "level": "master",
+    "name": "MS in Machine Learning and Data Science",
+    "field": "Data Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall 2027 scholarship priority", "deadline": "2026-12-01"},
+      {"name": "Fall 2027 regular decision", "deadline": "2027-01-15"}
+    ],
+    "url": "https://www.mccormick.northwestern.edu/machine-learning-data-science/admissions/",
+    "source_url": "https://www.mccormick.northwestern.edu/machine-learning-data-science/admissions/"
+  },
+  {
+    "institution": "Duke University",
+    "level": "master",
+    "name": "Master in Interdisciplinary Data Science (MIDS)",
+    "field": "Data Science",
+    "track": null,
+    "funding_typical": "self",
+    "gre_policy": null,
+    "rounds": [
+      {"name": "Fall", "deadline": null, "rule": "Deadline not confirmed for this cycle. Check the official page."}
+    ],
+    "url": "https://datascience.duke.edu/admissions/",
+    "source_url": "https://datascience.duke.edu/admissions/"
+  }
+]

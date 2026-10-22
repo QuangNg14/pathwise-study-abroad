@@ -1,0 +1,346 @@
+[
+  {
+    "seed_key": "software-engineering:break_in:1",
+    "pillar_slug": "software-engineering",
+    "stage": "break_in",
+    "title": "Build two projects you can defend line by line",
+    "summary": "Recruiters skim, engineers probe. Two small projects you fully understand beat five tutorials you cannot explain.",
+    "body_md": "Entry-level screens reward depth you can talk about, not a long list of repositories.\n\n**Pick projects with a real constraint.** A task tracker is fine if it handles something\nnon-trivial: offline sync, concurrent edits, a slow external API you had to cache.\nThe constraint is what you will talk about in interviews.\n\n**Own every layer you list.** If the resume says \"PostgreSQL\", be ready to explain the\nschema, one index you added and why, and what happens when two requests write the same row.\n\n**Ship it.** A deployed link, a README with a one-paragraph problem statement, a diagram,\nand a short \"what I would change\" section signal judgment.\n\n**Checklist**\n- One project that stores and queries data, one that talks to another service.\n- Tests for the core logic, run in CI.\n- Commit history that shows iteration, not one giant upload.\n",
+    "min_level": "free",
+    "links": [
+      {
+        "kind": "resource",
+        "ref": "/projects",
+        "label": "Project ideas"
+      }
+    ]
+  },
+  {
+    "seed_key": "software-engineering:get_interviews:1",
+    "pillar_slug": "software-engineering",
+    "stage": "get_interviews",
+    "title": "Write bullets that show scope, action and result",
+    "summary": "Most engineering resumes list technologies. Strong ones describe a problem, what you changed and a measurable outcome.",
+    "body_md": "A useful bullet answers three questions: what was the situation, what did *you* do, and\nwhat changed because of it.\n\n- Weak: \"Worked on backend APIs using Node.js.\"\n- Stronger: \"Rewrote the order lookup endpoint to batch database reads, cutting p95 latency\n  from 900 ms to 180 ms for 40k daily requests.\"\n\n**No metric? Use scope.** Number of users, services touched, size of the dataset, or\nthe team that depended on the work.\n\n**Order matters.** Put the bullet closest to the target role first in each section. Tailor\nthe top third of the page for each application family (backend, frontend, infra).\n\n**Referrals beat cold applications.** For each target company, find one engineer who\nshares a school, previous employer or community with you and ask a specific question about\ntheir team before asking for a referral.\n",
+    "min_level": "free",
+    "links": [
+      {
+        "kind": "resource",
+        "ref": "/editor/new",
+        "label": "Resume editor"
+      },
+      {
+        "kind": "resource",
+        "ref": "/networking",
+        "label": "Networking"
+      }
+    ]
+  },
+  {
+    "seed_key": "software-engineering:ace_interviews:1",
+    "pillar_slug": "software-engineering",
+    "stage": "ace_interviews",
+    "title": "Run coding rounds out loud with a fixed routine",
+    "summary": "Interviewers grade communication and process, not only the final code. A repeatable routine keeps you calm and visible.",
+    "body_md": "Use the same five steps every time so nerves do not decide your process:\n\n1. **Restate and clarify.** Inputs, outputs, size limits, edge cases. Write two examples.\n2. **Brute force first.** Say it, give its complexity, and ask whether to optimize.\n3. **Find the bottleneck.** Name what repeats or what you search for; that usually points to\n   a hash map, two pointers, a heap or sorting.\n4. **Code in small, named pieces.** Narrate intent, not keystrokes.\n5. **Test by hand.** Walk one normal case and one edge case through the code before\n   saying you are done.\n\nFor system design, lead with requirements and rough numbers (requests per second, data\nsize), sketch the simplest design that works, then scale the one component that breaks first.\n\nPractice timed: 35 minutes per problem, then review what slowed you down.\n",
+    "min_level": "free",
+    "links": [
+      {
+        "kind": "resource",
+        "ref": "/practice",
+        "label": "Practice and mock interviews"
+      },
+      {
+        "kind": "resource",
+        "ref": "/questions",
+        "label": "Question bank"
+      }
+    ]
+  },
+  {
+    "seed_key": "software-engineering:grow:1",
+    "pillar_slug": "software-engineering",
+    "stage": "grow",
+    "title": "Your first year: make your work easy to see",
+    "summary": "Early promotions follow visible, reliable delivery. Pick a small area to own and write down what you change.",
+    "body_md": "**First 90 days.** Ship a small change in week one, learn the deploy and on-call path, and\nkeep a running log of questions you asked and answers you found. That log becomes onboarding\ndocs for the next hire and shows initiative.\n\n**Own something.** A flaky test suite, a slow build or an internal tool nobody maintains are\ngood candidates: low competition, visible impact.\n\n**Write it down.** A one-page design note before a non-trivial change invites feedback early\nand leaves a record your manager can point to during reviews.\n\n**Keep a brag document.** Each week, one line: what shipped, who it helped, any number that\nmoved. Review cycles reward people who can recall their impact precisely.\n",
+    "min_level": "contributor",
+    "links": []
+  },
+  {
+    "seed_key": "data:break_in:1",
+    "pillar_slug": "data",
+    "stage": "break_in",
+    "title": "SQL first, then one analysis you can present end to end",
+    "summary": "Analyst and data roles screen on SQL fluency and on whether you can turn a messy question into a clear answer.",
+    "body_md": "**SQL is the entry ticket.** Be comfortable with joins, aggregation with `GROUP BY` and\n`HAVING`, window functions (`ROW_NUMBER`, running totals), and handling `NULL`s.\n\n**Build one portfolio analysis with a decision at the end.** Pick a public dataset in a\ndomain you care about, write the business question first (\"which neighborhoods should a\ndelivery service launch in next?\"), then show cleaning, analysis and a recommendation with\ncaveats.\n\n**Show the work in the format teams use.** A notebook or repository with readable SQL,\na short written summary and two or three charts with labelled axes.\n\n**Pick a lane early.** Analytics (SQL, dashboards, experiments), data engineering\n(pipelines, modelling, orchestration) and data science (statistics, modelling) hire on\ndifferent signals; tailor projects to one.\n",
+    "min_level": "free",
+    "links": []
+  },
+  {
+    "seed_key": "data:get_interviews:1",
+    "pillar_slug": "data",
+    "stage": "get_interviews",
+    "title": "Lead with decisions your analysis changed",
+    "summary": "Data resumes that list tools blend together. Bullets that tie analysis to a decision or a metric stand out.",
+    "body_md": "- Weak: \"Created dashboards in a BI tool.\"\n- Stronger: \"Built a weekly churn dashboard used by the retention team to target outreach,\n  reducing monthly churn from 6.1% to 5.2% over a quarter.\"\n\n**Name the stakeholder.** Who used your output, and what did they do differently?\n\n**Quantify data scale honestly.** Rows, tables, refresh frequency, sources joined.\n\n**Tailor by lane.** For engineering roles, lead with pipeline reliability and data volume;\nfor analytics, lead with decisions and experiments; for science, lead with model impact\nand evaluation method.\n",
+    "min_level": "free",
+    "links": [
+      {
+        "kind": "resource",
+        "ref": "/editor/new",
+        "label": "Resume editor"
+      }
+    ]
+  },
+  {
+    "seed_key": "data:ace_interviews:1",
+    "pillar_slug": "data",
+    "stage": "ace_interviews",
+    "title": "Answer case and SQL rounds with a stated plan",
+    "summary": "Data interviews mix live SQL, metrics cases and statistics. Saying your plan before executing it earns partial credit even when time runs out.",
+    "body_md": "**Live SQL.** Clarify the grain of each table before writing anything (\"one row per order\nor per order line?\"). Build the query in steps with CTEs and check row counts mentally.\n\n**Metrics cases** (\"daily active users dropped 10%, why?\"):\n1. Confirm the metric definition and whether the drop is real (logging, timezone, bots).\n2. Segment: platform, region, new vs returning, acquisition channel.\n3. Look for a change: release, pricing, seasonality, a competitor event.\n4. Propose how you would confirm the cause and what you would recommend.\n\n**Experiments.** Know how to pick a primary metric, estimate sample size at a high level,\nand explain why peeking at results early inflates false positives.\n",
+    "min_level": "free",
+    "links": [
+      {
+        "kind": "resource",
+        "ref": "/questions",
+        "label": "Question bank"
+      }
+    ]
+  },
+  {
+    "seed_key": "data:grow:1",
+    "pillar_slug": "data",
+    "stage": "grow",
+    "title": "Become the person who owns a metric",
+    "summary": "Growth in data roles comes from trust. Owning one important metric, its definition and its quality, builds that trust fast.",
+    "body_md": "**Pick one metric the business watches** and become its steward: write the definition,\ndocument edge cases, add data quality checks, and explain every unexpected move.\n\n**Automate your repeat requests.** If you answer the same question twice, build a\nself-serve view and spend the saved time on deeper work.\n\n**Translate, do not just report.** End each analysis with \"what we should do\" and the\nconfidence you have in it.\n\n**Learn the adjacent layer.** Analysts who understand the pipeline and engineers who\nunderstand the business question both move up faster.\n",
+    "min_level": "contributor",
+    "links": []
+  },
+  {
+    "seed_key": "product-management:break_in:1",
+    "pillar_slug": "product-management",
+    "stage": "break_in",
+    "title": "Build product evidence before you have the title",
+    "summary": "Entry PM roles are scarce. Adjacent roles and self-run product work give you the stories hiring managers look for.",
+    "body_md": "**Common doors in:** associate PM programs, product analyst, program or project manager,\ncustomer success or solutions roles on a product team, and internal transfers.\n\n**Create product evidence now.**\n- Run a small product end to end: a newsletter, a community tool, a student app. Define a\n  user, a problem, a metric and iterate on it.\n- Write teardown notes for products you use: who is the user, what job does the feature\n  do, what would you change and how would you measure it.\n\n**Learn the vocabulary of trade-offs.** Scope vs time, user value vs business value, and\nhow engineering effort is estimated.\n",
+    "min_level": "free",
+    "links": []
+  },
+  {
+    "seed_key": "product-management:get_interviews:1",
+    "pillar_slug": "product-management",
+    "stage": "get_interviews",
+    "title": "Frame every bullet as problem, decision, outcome",
+    "summary": "PM screeners look for ownership of outcomes and evidence that you made trade-offs, not just that you attended meetings.",
+    "body_md": "- Weak: \"Coordinated with engineering and design on new features.\"\n- Stronger: \"Prioritized a checkout redesign over two requested features after interviewing\n  12 customers; conversion rose 8% in the first month.\"\n\n**Show the decision.** What options existed, which you chose, and why.\n\n**Show cross-functional pull.** Name the functions you aligned (engineering, design, sales,\nsupport) without claiming you managed them.\n\n**Tailor to the product type.** Consumer roles value experimentation and growth metrics;\nplatform and B2B roles value customer discovery and technical depth.\n",
+    "min_level": "free",
+    "links": [
+      {
+        "kind": "resource",
+        "ref": "/editor/new",
+        "label": "Resume editor"
+      }
+    ]
+  },
+  {
+    "seed_key": "product-management:ace_interviews:1",
+    "pillar_slug": "product-management",
+    "stage": "ace_interviews",
+    "title": "Use one structure for product sense, another for execution",
+    "summary": "Product interviews test structured thinking. Having a default structure per question type keeps answers focused.",
+    "body_md": "**Product sense** (\"design a product for X\"):\n1. Clarify the goal and constraints.\n2. Pick a user segment and say why.\n3. List their main pain points, choose one.\n4. Brainstorm a few solutions, choose one with a clear trade-off.\n5. Define a success metric and one guardrail metric.\n\n**Execution** (\"metric X dropped\" or \"how would you launch Y\"): define the metric, segment,\nhypothesize causes, decide what data confirms each, and state the decision you would take.\n\n**Behavioral.** Prepare stories for disagreement with engineering, a failed launch, and\na hard prioritization call. Each story should end with what you learned.\n",
+    "min_level": "free",
+    "links": []
+  },
+  {
+    "seed_key": "product-management:grow:1",
+    "pillar_slug": "product-management",
+    "stage": "grow",
+    "title": "Earn trust with clear documents and kept promises",
+    "summary": "PM influence comes without authority. Clear writing and reliable follow-through build it faster than anything else.",
+    "body_md": "**Write short, decision-ready docs.** Problem, evidence, options, recommendation, open\nquestions. Send it before the meeting so the meeting is for decisions.\n\n**Close loops.** Track every commitment you make in a meeting and report back on each.\n\n**Spend time with users every month.** Calls, support tickets, session recordings. PMs who\nbring fresh user evidence win prioritization debates.\n\n**Measure after launch.** Share results, including disappointing ones, and the next step.\n",
+    "min_level": "contributor",
+    "links": []
+  },
+  {
+    "seed_key": "graphic-design:break_in:1",
+    "pillar_slug": "graphic-design",
+    "stage": "break_in",
+    "title": "A tight portfolio of three case studies beats a gallery",
+    "summary": "Hiring managers want to see how you think. Three case studies that show brief, process and outcome outperform dozens of final images.",
+    "body_md": "**Structure each case study:**\n1. The brief: who it was for and what problem it solved.\n2. Constraints: brand rules, formats, deadline, budget.\n3. Exploration: two or three directions and why you dropped them.\n4. Final work in context (mockups on real formats).\n5. Result or feedback, even if it was a personal or student project.\n\n**Range with focus.** Show one strong specialty (brand identity, editorial, motion,\npackaging) plus enough range to fit a generalist role.\n\n**Self-initiated briefs count.** Redesign a local business identity or a nonprofit\ncampaign, and say clearly that it is self-initiated.\n",
+    "min_level": "free",
+    "links": []
+  },
+  {
+    "seed_key": "graphic-design:get_interviews:1",
+    "pillar_slug": "graphic-design",
+    "stage": "get_interviews",
+    "title": "Make your portfolio site and resume do different jobs",
+    "summary": "The resume gets you past the filter; the portfolio gets you the call. Each needs to be scannable in under a minute.",
+    "body_md": "**Resume:** a single page, plain layout (applicant tracking systems struggle with complex\ndesigns), tools listed once, and bullets about outcomes: launches, audiences reached,\nturnaround times.\n\n**Portfolio site:** the strongest case study first, a short intro line saying what you do\nand for whom, and a clear contact path. Load speed matters; compress images.\n\n**Tailor the order.** For an agency, lead with variety and speed; for an in-house brand\nteam, lead with system thinking and consistency across many assets.\n",
+    "min_level": "free",
+    "links": []
+  },
+  {
+    "seed_key": "graphic-design:ace_interviews:1",
+    "pillar_slug": "graphic-design",
+    "stage": "ace_interviews",
+    "title": "Present work as decisions, and prepare for the design exercise",
+    "summary": "Design interviews are presentations. Explaining why each choice was made matters as much as the visuals.",
+    "body_md": "**Portfolio walkthrough.** For each project, two minutes: goal, your role, one key decision\nand its rationale, and the result. Invite questions instead of narrating every screen.\n\n**Take-home or live exercise.** Confirm scope and time budget before starting. Show sketches\nand rejected directions; interviewers want to see process, not only polish.\n\n**Critique questions.** Practice giving feedback on an existing design: what works, what\ndoes not serve the goal, and one concrete change.\n\n**Ask about the team's process:** how briefs arrive, who approves work, and how feedback\nis given.\n",
+    "min_level": "free",
+    "links": []
+  },
+  {
+    "seed_key": "graphic-design:grow:1",
+    "pillar_slug": "graphic-design",
+    "stage": "grow",
+    "title": "Grow from executing briefs to shaping them",
+    "summary": "Senior designers influence what gets made. Start by asking better questions about the brief itself.",
+    "body_md": "**Question the brief early.** Who is the audience, what should they do after seeing this,\nand how will we know it worked?\n\n**Build reusable systems.** Templates, component libraries and brand guidelines multiply\nyour impact and show strategic thinking.\n\n**Collect evidence of impact.** Engagement numbers, sales lifts, time saved for other teams.\n\n**Keep a personal practice.** Regular self-directed work keeps your portfolio current and\nyour skills ahead of what your job requires.\n",
+    "min_level": "contributor",
+    "links": []
+  },
+  {
+    "seed_key": "marketing:break_in:1",
+    "pillar_slug": "marketing",
+    "stage": "break_in",
+    "title": "Run a small campaign and report its numbers",
+    "summary": "Marketing teams hire people who can show results. A small campaign you planned, ran and measured is the best entry evidence.",
+    "body_md": "**Pick a channel and a goal.** Grow a newsletter, a student club's event signups, a small\nshop's social following. Set a target and a time window.\n\n**Document the loop:** audience, message, channel, budget (even if zero), result, and what\nyou changed after the first week.\n\n**Learn the measurement basics:** conversion rate, cost per acquisition, retention, and how\ntracking links and analytics tools attribute results.\n\n**Choose a direction:** growth and performance, content and brand, product marketing, or\nlifecycle and email. Each rewards different portfolio pieces.\n",
+    "min_level": "free",
+    "links": []
+  },
+  {
+    "seed_key": "marketing:get_interviews:1",
+    "pillar_slug": "marketing",
+    "stage": "get_interviews",
+    "title": "Quantify reach, conversion and efficiency",
+    "summary": "Marketing bullets should read like a campaign report: what you ran, for whom, and what it produced.",
+    "body_md": "- Weak: \"Managed social media accounts.\"\n- Stronger: \"Planned a six-week short-video series for a campus food startup; followers grew\n  from 800 to 4,100 and promo-code orders rose 35%.\"\n\n**Show the funnel stage you moved:** awareness, consideration, conversion or retention.\n\n**Include a writing or creative sample link** for content and brand roles.\n\n**For product marketing,** emphasize positioning, launches and work with product teams.\n",
+    "min_level": "free",
+    "links": [
+      {
+        "kind": "resource",
+        "ref": "/editor/new",
+        "label": "Resume editor"
+      }
+    ]
+  },
+  {
+    "seed_key": "marketing:ace_interviews:1",
+    "pillar_slug": "marketing",
+    "stage": "ace_interviews",
+    "title": "Prepare a campaign plan you can sketch in ten minutes",
+    "summary": "Many marketing interviews include a case: launch a product, grow a channel, or fix a falling metric.",
+    "body_md": "Use a simple structure:\n\n1. **Goal and metric.** What does success look like and by when?\n2. **Audience.** One primary segment, what they care about, where they spend time.\n3. **Message.** One sentence of positioning and the proof behind it.\n4. **Channels and budget.** Two or three channels, why each fits the audience.\n5. **Measurement.** What you track weekly and the result that would make you stop or scale.\n\nBring one past campaign you can discuss in detail, including what did not work.\n",
+    "min_level": "free",
+    "links": []
+  },
+  {
+    "seed_key": "marketing:grow:1",
+    "pillar_slug": "marketing",
+    "stage": "grow",
+    "title": "Connect your work to revenue",
+    "summary": "Marketers who can show their contribution to revenue earn bigger budgets and bigger roles.",
+    "body_md": "**Learn the company's funnel numbers** and where your channel sits in it.\n\n**Test continuously.** A small, well-documented test each month builds a record of\nlearning that compounds.\n\n**Partner with sales and product.** Shared definitions of a qualified lead or an activated\nuser avoid arguments and make your results credible.\n\n**Write quarterly summaries:** what you tried, what worked, what you stopped, and the\nimpact in revenue or pipeline terms.\n",
+    "min_level": "contributor",
+    "links": []
+  },
+  {
+    "seed_key": "consulting:break_in:1",
+    "pillar_slug": "consulting",
+    "stage": "break_in",
+    "title": "Show structured problem solving and leadership early",
+    "summary": "Consulting screens look for academic strength, leadership and evidence that you can structure ambiguous problems.",
+    "body_md": "**Signals that matter:** strong grades or test results, leadership roles with outcomes,\nand analytical work (research, competitions, pro bono projects).\n\n**Join or start case activities.** Case clubs, consulting competitions and nonprofit\nadvisory projects give you stories and practice at the same time.\n\n**Know the firm types.** Strategy, operations, technology and boutique or industry\nspecialists hire differently and value different backgrounds.\n\n**Start networking early.** Recruiting calendars often run months ahead of start dates.\n",
+    "min_level": "free",
+    "links": []
+  },
+  {
+    "seed_key": "consulting:get_interviews:1",
+    "pillar_slug": "consulting",
+    "stage": "get_interviews",
+    "title": "Tailor a one-page resume to the firm's screening style",
+    "summary": "Consulting resumes are scanned for achievement and leadership in seconds. Clean format and quantified impact are essential.",
+    "body_md": "**One page, reverse chronological, consistent formatting.** Education at the top for\nstudents and recent graduates.\n\n**Every bullet shows impact:** \"Led a team of five to redesign volunteer scheduling, cutting\nno-shows by 30%.\"\n\n**Leadership section matters.** Show progression and responsibility, not just membership.\n\n**Networking conversations:** prepare two thoughtful questions about the person's projects\nand one sentence on why that firm. Follow up with a short thank-you note.\n",
+    "min_level": "free",
+    "links": [
+      {
+        "kind": "resource",
+        "ref": "/networking",
+        "label": "Networking"
+      }
+    ]
+  },
+  {
+    "seed_key": "consulting:ace_interviews:1",
+    "pillar_slug": "consulting",
+    "stage": "ace_interviews",
+    "title": "Lead the case: structure, math, synthesis",
+    "summary": "Case interviews reward a clear structure, accurate mental math and a crisp final recommendation.",
+    "body_md": "**Open with a tailored structure.** Avoid generic frameworks; break the problem into three\nor four drivers specific to the case and say which you would explore first.\n\n**Do the math out loud.** Round sensibly, label units, and sanity check results against\nintuition.\n\n**Read charts quickly.** State the headline first, then the detail that matters.\n\n**Synthesize.** End with a recommendation, two supporting points, risks and next steps.\n\n**Fit questions.** Prepare stories on leadership, teamwork, failure and influence using a\nsituation, action and result format. Keep each under two minutes.\n",
+    "min_level": "free",
+    "links": []
+  },
+  {
+    "seed_key": "consulting:grow:1",
+    "pillar_slug": "consulting",
+    "stage": "grow",
+    "title": "Build a reputation for clean work and clear updates",
+    "summary": "Early consulting careers move on reliability: accurate analysis, clear slides and no surprises for your manager.",
+    "body_md": "**Check your numbers twice** and keep a source log for every figure.\n\n**Write slide headlines as conclusions,** not topics.\n\n**Send short daily updates** during intense phases: done, next, blockers.\n\n**Find a sponsor.** Ask for feedback after every engagement and act on it visibly.\n\n**Choose an emerging specialty** after your first year, by industry or capability, to\nbecome the go-to person for staffing.\n",
+    "min_level": "contributor",
+    "links": []
+  },
+  {
+    "seed_key": "finance-ib:break_in:1",
+    "pillar_slug": "finance-ib",
+    "stage": "break_in",
+    "title": "Learn the technical basics and start networking early",
+    "summary": "Finance recruiting runs early and relies heavily on networking. Technical basics and a clear story get you into conversations.",
+    "body_md": "**Technical foundation:** how the three financial statements link, basic valuation methods\n(comparable companies, precedent transactions, discounted cash flow), and enterprise value\nversus equity value.\n\n**Know the paths:** investment banking, sales and trading, equity research, corporate\nfinance, asset management and private markets differ in hours, skills and exit options.\n\n**Your story:** two or three sentences on why finance, why this path and what you have\ndone to test your interest (investment club, competitions, coursework, internships).\n\n**Recruiting timelines are early.** Plan networking well before applications open.\n",
+    "min_level": "free",
+    "links": []
+  },
+  {
+    "seed_key": "finance-ib:get_interviews:1",
+    "pillar_slug": "finance-ib",
+    "stage": "get_interviews",
+    "title": "Network deliberately and keep a tracker",
+    "summary": "In finance, conversations with people at the firm often decide who gets interviewed. Organize outreach like a pipeline.",
+    "body_md": "**Build a tracker:** firm, group, contact, date, notes, next step. Aim for steady weekly\noutreach rather than bursts.\n\n**Short, specific messages:** who you are, the shared connection, and a request for a brief\ncall about their group.\n\n**On the call:** ask about their deals or work, the team's culture and what makes interns\nsuccessful. Close by asking who else you should speak with.\n\n**Resume:** one page, deal or transaction experience first if you have it, then quantified\nanalytical work.\n",
+    "min_level": "free",
+    "links": [
+      {
+        "kind": "resource",
+        "ref": "/networking",
+        "label": "Networking"
+      }
+    ]
+  },
+  {
+    "seed_key": "finance-ib:ace_interviews:1",
+    "pillar_slug": "finance-ib",
+    "stage": "ace_interviews",
+    "title": "Master the common technical questions and your deal story",
+    "summary": "Finance interviews mix technical questions, market awareness and behavioral fit. Preparation is very predictable.",
+    "body_md": "**Technical:** walk through a discounted cash flow, explain how a change in one line item\nflows through the three statements, and explain when each valuation method fits.\n\n**Markets:** be ready to discuss one recent transaction or market move and its rationale.\n\n**Behavioral:** why finance, why this firm, a teamwork story and a time you handled pressure.\n\n**Practice concise answers.** Most technical answers should take under a minute. Say\n\"I would need to check\" rather than guessing confidently.\n",
+    "min_level": "free",
+    "links": []
+  },
+  {
+    "seed_key": "finance-ib:grow:1",
+    "pillar_slug": "finance-ib",
+    "stage": "grow",
+    "title": "Be reliable on the details, then build judgment",
+    "summary": "Analysts are evaluated on accuracy and responsiveness first. Judgment and client skills come next.",
+    "body_md": "**Build a personal checklist** for models and decks: formulas, links, formatting, numbers\nconsistent across pages.\n\n**Learn from markups.** Keep a list of recurring comments and stop repeating them.\n\n**Understand the deal,** not just your task: why the client is doing it and what matters to\nthem.\n\n**Plan your next step early.** Know which skills your target exit or promotion values and\nseek work that builds them.\n",
+    "min_level": "contributor",
+    "links": []
+  }
+]

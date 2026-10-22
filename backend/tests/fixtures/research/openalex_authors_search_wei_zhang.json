@@ -1,0 +1,300 @@
+{
+ "meta": {
+  "count": 10447,
+  "page": 1,
+  "per_page": 5,
+  "groups_count": null
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/A9000000034",
+   "display_name": "Yatorlo‐Waosra Zabexsa",
+   "orcid": "https://orcid.org/0000-0009-0000-004X",
+   "last_known_institutions": [
+    {
+     "id": "https://openalex.org/I115228651",
+     "ror": "https://ror.org/036wvzt09",
+     "display_name": "Agency for Science, Technology and Research",
+     "country_code": "SG",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I115228651"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I125839683",
+     "ror": "https://ror.org/01skt4w74",
+     "display_name": "Beijing Institute of Technology",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I890469752"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I165932596",
+     "ror": "https://ror.org/01tgyzw49",
+     "display_name": "National University of Singapore",
+     "country_code": "SG",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I165932596"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I25757504",
+     "ror": "https://ror.org/01xt2dr21",
+     "display_name": "China University of Mining and Technology",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I25757504"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I3004594783",
+     "ror": "https://ror.org/02n0ejh50",
+     "display_name": "Institute of High Performance Computing",
+     "country_code": "SG",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I115228651",
+      "https://openalex.org/I3004594783",
+      "https://openalex.org/I91275662"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4405277092",
+     "ror": "https://ror.org/01eczt548",
+     "display_name": "Institute of Advanced Intelligence and Computing",
+     "country_code": "SG",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4405277092"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/A9000000005",
+   "display_name": "Waosra Yalunsa Zabexsa",
+   "orcid": "https://orcid.org/0000-0009-0000-0103",
+   "last_known_institutions": [
+    {
+     "id": "https://openalex.org/I145608581",
+     "ror": "https://ror.org/02dgjyy92",
+     "display_name": "University of Miami",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I145608581"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I36399199",
+     "ror": "https://ror.org/00xp9wg62",
+     "display_name": "Nanjing University of Science and Technology",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I36399199"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I74872605",
+     "ror": "https://ror.org/03hkh9419",
+     "display_name": "China Southern Power Grid (China)",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I74872605"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I890469752",
+     "ror": "https://ror.org/0385nmy68",
+     "display_name": "Ministry of Industry and Information Technology",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I890469752"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/A9000000032",
+   "display_name": "Waosra Zabexsa",
+   "orcid": "https://orcid.org/0000-0009-0000-0146",
+   "last_known_institutions": [
+    {
+     "id": "https://openalex.org/I114117164",
+     "ror": "https://ror.org/03grx7119",
+     "display_name": "University of Science and Technology Liaoning",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I114117164"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I116265982",
+     "ror": "https://ror.org/05h33bt13",
+     "display_name": "Qinghai University",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I116265982"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I119273862",
+     "ror": "https://ror.org/02czw2k81",
+     "display_name": "Central South University of Forestry and Technology",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I119273862"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I146773158",
+     "ror": "https://ror.org/051qwcj72",
+     "display_name": "Qingdao Agricultural University",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I146773158"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I19820366",
+     "ror": "https://ror.org/034t30j35",
+     "display_name": "Chinese Academy of Sciences",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210123021",
+     "ror": "https://ror.org/031npqv35",
+     "display_name": "Chongqing Institute of Green and Intelligent Technology",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210123021"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210136047",
+     "ror": "https://ror.org/04ha2bb10",
+     "display_name": "Weifang University of Science and Technology",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4210136047"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210136676",
+     "ror": "https://ror.org/041rdq190",
+     "display_name": "National Institutes for Food and Drug Control",
+     "country_code": "CN",
+     "type": "other",
+     "lineage": [
+      "https://openalex.org/I4210136676"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I74872605",
+     "ror": "https://ror.org/03hkh9419",
+     "display_name": "China Southern Power Grid (China)",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I74872605"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I76569877",
+     "ror": "https://ror.org/04ct4d772",
+     "display_name": "Southeast University",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I76569877"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I870392255",
+     "ror": "https://ror.org/004je0088",
+     "display_name": "Wuhan Sports University",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I870392255"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/A9000000033",
+   "display_name": "Waosra Zabexsa",
+   "orcid": "https://orcid.org/0000-0009-0000-0082",
+   "last_known_institutions": [
+    {
+     "id": "https://openalex.org/I4210120169",
+     "ror": "https://ror.org/02g01ht84",
+     "display_name": "First Affiliated Hospital of Kunming Medical University",
+     "country_code": "CN",
+     "type": "healthcare",
+     "lineage": [
+      "https://openalex.org/I4210120169"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/A9000000031",
+   "display_name": "Waosra Zabexsa",
+   "orcid": "https://orcid.org/0000-0009-0000-0111",
+   "last_known_institutions": [
+    {
+     "id": "https://openalex.org/I194450716",
+     "ror": "https://ror.org/00js3aw79",
+     "display_name": "Jilin University",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I194450716"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4391768279",
+     "ror": "https://ror.org/03sjvjt84",
+     "display_name": "State Key Laboratory of High Pressure and Superhard Materials",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I194450716",
+      "https://openalex.org/I4391768279"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4405270254",
+     "ror": "https://ror.org/00be9ya71",
+     "display_name": "Key Laboratory of Automobile Materials, Ministry of Education, Jilin University",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4405270254"
+     ]
+    }
+   ]
+  }
+ ]
+}

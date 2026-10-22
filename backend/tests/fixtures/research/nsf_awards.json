@@ -1,0 +1,94 @@
+{
+ "response": {
+  "award": [
+   {
+    "id": "2433308",
+    "title": "Collaborative Research: III: Small: Towards A Computational Foundation of Teams Network Science",
+    "startDate": "08/01/2025",
+    "expDate": "07/31/2028",
+    "awardeeName": "University of Illinois at Urbana-Champaign",
+    "piFirstName": "Haphibex",
+    "piLastName": "Tadalvel",
+    "pdPIName": "Haphibex Tadalvel",
+    "agency": "NSF"
+   },
+   {
+    "id": "2416070",
+    "title": "SLES: NetSafe: Towards a Computational Foundation of Safe Graph Neural Networks",
+    "startDate": "10/01/2024",
+    "expDate": "09/30/2027",
+    "awardeeName": "University of Illinois at Urbana-Champaign",
+    "piFirstName": "Haphibex",
+    "piLastName": "Tadalvel",
+    "pdPIName": "Haphibex Tadalvel",
+    "agency": "NSF"
+   },
+   {
+    "id": "2324770",
+    "title": "Collaborative Research: III: Small: Reconstruction of Diffusion History in Cyber and Human Networks with Applications in Epidemiology and Cybersecurity",
+    "startDate": "10/01/2023",
+    "expDate": "09/30/2027",
+    "awardeeName": "University of Illinois at Urbana-Champaign",
+    "piFirstName": "Haphibex",
+    "piLastName": "Tadalvel",
+    "pdPIName": "Haphibex Tadalvel",
+    "agency": "NSF"
+   },
+   {
+    "id": "2134079",
+    "title": "Collaborative Research: Towards a Theoretic Foundation for Optimal Deep Graph Learning",
+    "startDate": "01/01/2022",
+    "expDate": "12/31/2026",
+    "awardeeName": "University of Illinois at Urbana-Champaign",
+    "piFirstName": "Haphibex",
+    "piLastName": "Tadalvel",
+    "pdPIName": "Haphibex Tadalvel",
+    "agency": "NSF"
+   },
+   {
+    "id": "1939725",
+    "title": "FAI: Towards a Computational Foundation for Fair Network Learning",
+    "startDate": "01/01/2020",
+    "expDate": "12/31/2024",
+    "awardeeName": "University of Illinois at Urbana-Champaign",
+    "piFirstName": "Haphibex",
+    "piLastName": "Tadalvel",
+    "pdPIName": "Haphibex Tadalvel",
+    "agency": "NSF"
+   },
+   {
+    "id": "1947135",
+    "title": "CAREER: Network Robustification: Theories, Algorithms and Applications",
+    "startDate": "08/15/2019",
+    "expDate": "07/31/2025",
+    "awardeeName": "University of Illinois at Urbana-Champaign",
+    "piFirstName": "Haphibex",
+    "piLastName": "Tadalvel",
+    "pdPIName": "Haphibex Tadalvel",
+    "agency": "NSF"
+   },
+   {
+    "id": "1743040",
+    "title": "EAGER:   Collaborative Research:   Correspondence Discovery in Disparate Networks",
+    "startDate": "08/01/2017",
+    "expDate": "07/31/2018",
+    "awardeeName": "Arizona State University",
+    "piFirstName": "Haphibex",
+    "piLastName": "Tadalvel",
+    "pdPIName": "Haphibex Tadalvel",
+    "agency": "NSF"
+   },
+   {
+    "id": "1651203",
+    "title": "CAREER: Network Robustification: Theories, Algorithms and Applications",
+    "startDate": "08/01/2017",
+    "expDate": "01/31/2020",
+    "awardeeName": "Arizona State University",
+    "piFirstName": "Haphibex",
+    "piLastName": "Tadalvel",
+    "pdPIName": "Haphibex Tadalvel",
+    "agency": "NSF"
+   }
+  ]
+ }
+}

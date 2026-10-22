@@ -1,0 +1,79 @@
+{
+ "_note": "Shaped after the documented RePORTER v2 projects/search response (api.reporter.nih.gov was in maintenance when fixtures were recorded); names and ids are illustrative.",
+ "meta": {
+  "search_id": null,
+  "total": 3,
+  "offset": 0,
+  "limit": 25,
+  "sort_field": null,
+  "sort_order": "desc"
+ },
+ "results": [
+  {
+   "appl_id": 11000001,
+   "project_num": "5R01GM000001-03",
+   "project_title": "Machine learning methods for single-cell genomics",
+   "project_start_date": "2024-04-01T12:04:00",
+   "project_end_date": "2028-03-31T12:03:00",
+   "organization": {
+    "org_name": "STANFORD UNIVERSITY",
+    "org_city": "STANFORD",
+    "org_country": "UNITED STATES"
+   },
+   "principal_investigators": [
+    {
+     "profile_id": 1,
+     "first_name": "DAFENLUN",
+     "middle_name": "",
+     "last_name": "KADALRI",
+     "is_contact_pi": true,
+     "full_name": "DAFENLUN  KADALRI"
+    }
+   ]
+  },
+  {
+   "appl_id": 9000002,
+   "project_num": "5R01GM000002-05",
+   "project_title": "Probabilistic models of cellular networks",
+   "project_start_date": "2014-04-01T12:04:00",
+   "project_end_date": "2019-03-31T12:03:00",
+   "organization": {
+    "org_name": "STANFORD UNIVERSITY",
+    "org_city": "STANFORD",
+    "org_country": "UNITED STATES"
+   },
+   "principal_investigators": [
+    {
+     "profile_id": 1,
+     "first_name": "DAFENLUN",
+     "middle_name": "",
+     "last_name": "KADALRI",
+     "is_contact_pi": true,
+     "full_name": "DAFENLUN  KADALRI"
+    }
+   ]
+  },
+  {
+   "appl_id": 11000003,
+   "project_num": "1R21AI000003-01",
+   "project_title": "A same-name investigator at another institution",
+   "project_start_date": "2025-07-01T12:07:00",
+   "project_end_date": "2027-06-30T12:06:00",
+   "organization": {
+    "org_name": "UNIVERSITY OF WASHINGTON",
+    "org_city": "SEATTLE",
+    "org_country": "UNITED STATES"
+   },
+   "principal_investigators": [
+    {
+     "profile_id": 2,
+     "first_name": "DAFENLUN",
+     "middle_name": "",
+     "last_name": "KADALRI",
+     "is_contact_pi": true,
+     "full_name": "DAFENLUN  KADALRI"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message": {
+  "total-results": 9461287,
+  "items": [
+   {
+    "DOI": "10.1038/nature14539",
+    "type": "journal-article",
+    "title": [
+     "Deep learning"
+    ],
+    "author": [
+     {
+      "given": "Yacorbex",
+      "family": "Lavencor",
+      "sequence": "first"
+     },
+     {
+      "given": "Yacorlun",
+      "family": "Baosven",
+      "sequence": "additional"
+     },
+     {
+      "given": "Gatenos",
+      "family": "Hamello",
+      "sequence": "additional"
+     }
+    ],
+    "container-title": [
+     "Nature"
+    ],
+    "score": 65.43021,
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       27
+      ]
+     ]
+    },
+    "ISSN": [
+     "0028-0836",
+     "1476-4687"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       27
+      ]
+     ]
+    }
+   },
+   {
+    "DOI": "10.1145/3448250",
+    "type": "journal-article",
+    "title": [
+     "Deep learning for AI"
+    ],
+    "author": [
+     {
+      "given": "Yacorlun",
+      "family": "Baosven",
+      "sequence": "first"
+     },
+     {
+      "given": "Yacorbex",
+      "family": "Lavencor",
+      "sequence": "additional"
+     },
+     {
+      "given": "Gatenos",
+      "family": "Hamello",
+      "sequence": "additional"
+     }
+    ],
+    "container-title": [
+     "Communications of the ACM"
+    ],
+    "score": 48.112137,
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       6,
+       21
+      ]
+     ]
+    },
+    "ISSN": [
+     "0001-0782",
+     "1557-7317"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2021,
+       6,
+       21
+      ]
+     ]
+    }
+   },
+   {
+    "DOI": "10.1145/1553374.1553543",
+    "title": [
+     "Workshop summary: Workshop on learning feature hierarchies"
+    ],
+    "author": [
+     {
+      "given": "Kakalo",
+      "family": "Yu",
+      "sequence": "first"
+     },
+     {
+      "given": "Ramelno",
+      "family": "Savenzo",
+      "sequence": "additional"
+     },
+     {
+      "given": "Yacorbex",
+      "family": "Lavencor",
+      "sequence": "additional"
+     },
+     {
+      "given": "Gabexmar",
+      "family": "Hamello",
+      "sequence": "additional"
+     },
+     {
+      "given": "Yacorlun",
+      "family": "Baosven",
+      "sequence": "additional"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2009,
+       6,
+       14
+      ]
+     ]
+    },
+    "container-title": [
+     "Proceedings of the 26th Annual International Conference on Machine Learning"
+    ],
+    "type": "proceedings-article",
+    "score": 40.87873,
+    "published": {
+     "date-parts": [
+      [
+       2009,
+       6,
+       14
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

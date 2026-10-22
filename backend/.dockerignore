@@ -1,0 +1,40 @@
+# Build context exclusions.
+#
+# Secrets are injected at run time; never copy .env into an image layer.
+# For a local run, pass them with `docker run --env-file .env`.
+# ── Secrets ────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+env
+*.pem
+*.key
+
+# ── Local virtualenv and caches ────────────────────────────────────────────
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# ── Version control ────────────────────────────────────────────────────────
+.git/
+.gitignore
+
+# ── Local run artifacts ────────────────────────────────────────────────────
+reports/
+logs/
+
+# ── Tests ──────────────────────────────────────────────────────────────────
+# The image runs the app, not the suite; CI runs the suite.
+tests/
+
+# ── Editors / OS ───────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

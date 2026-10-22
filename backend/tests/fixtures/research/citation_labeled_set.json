@@ -1,0 +1,701 @@
+{
+ "_note": "Labeled regression set for the Citation Checker. Records mirror real Crossref, OpenAlex and Semantic Scholar payloads (trimmed); fabricated references are invented on purpose.",
+ "crossref_records": {
+  "10.1109/cvpr.2016.90": {
+   "DOI": "10.1109/CVPR.2016.90",
+   "title": [
+    "Deep Residual Learning for Image Recognition"
+   ],
+   "author": [
+    {
+     "given": "Kaosvel",
+     "family": "He",
+     "sequence": "first"
+    },
+    {
+     "given": "Xacormel",
+     "family": "Zabexsa",
+     "sequence": "additional"
+    },
+    {
+     "given": "Saduncor",
+     "family": "Ragarlun",
+     "sequence": "additional"
+    },
+    {
+     "given": "Jadunquil",
+     "family": "Sabrino",
+     "sequence": "additional"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2016,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
+   ],
+   "type": "proceedings-article"
+  },
+  "10.1038/nature14236": {
+   "DOI": "10.1038/nature14236",
+   "title": [
+    "Human-level control through deep reinforcement learning"
+   ],
+   "author": [
+    {
+     "given": "Valunven",
+     "family": "Macoros"
+    },
+    {
+     "given": "Karadal",
+     "family": "Kadalvel"
+    },
+    {
+     "given": "Damarri",
+     "family": "Sarifen"
+    },
+    {
+     "given": "Aatenno A.",
+     "family": "Radunfen"
+    },
+    {
+     "given": "Jamarri",
+     "family": "Vasara"
+    },
+    {
+     "given": "Maphimar G.",
+     "family": "Bazomar"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2015,
+      2,
+      25
+     ]
+    ]
+   },
+   "container-title": [
+    "Nature"
+   ],
+   "type": "journal-article",
+   "ISSN": [
+    "0028-0836",
+    "1476-4687"
+   ]
+  },
+  "10.1038/nature16961": {
+   "DOI": "10.1038/nature16961",
+   "title": [
+    "Mastering the game of Go with deep neural networks and tree search"
+   ],
+   "author": [
+    {
+     "given": "Damarri",
+     "family": "Sarifen"
+    },
+    {
+     "given": "Aarifen",
+     "family": "Habrisa"
+    },
+    {
+     "given": "Cafenven J.",
+     "family": "Magarcor"
+    },
+    {
+     "given": "Aarator",
+     "family": "Gaphiphi"
+    },
+    {
+     "given": "Ladalno",
+     "family": "Sasabri"
+    },
+    {
+     "given": "Galunmar",
+     "family": "van den Datorbex"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2016,
+      1,
+      27
+     ]
+    ]
+   },
+   "container-title": [
+    "Nature"
+   ],
+   "type": "journal-article"
+  },
+  "10.1038/nature12968": {
+   "DOI": "10.1038/nature12968",
+   "title": [
+    "Stimulus-triggered fate conversion of somatic cells into pluripotency"
+   ],
+   "author": [
+    {
+     "given": "Hamarten",
+     "family": "Oakafen"
+    },
+    {
+     "given": "Tazocor",
+     "family": "Wamarno"
+    },
+    {
+     "given": "Yarazo",
+     "family": "Sarimar"
+    },
+    {
+     "given": "Kanodal",
+     "family": "Kasazo"
+    },
+    {
+     "given": "Mabrivel P.",
+     "family": "Vavenfen"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2014,
+      1,
+      29
+     ]
+    ]
+   },
+   "container-title": [
+    "Nature"
+   ],
+   "type": "journal-article",
+   "updated-by": [
+    {
+     "DOI": "10.1038/nature13598",
+     "type": "retraction",
+     "label": "Retraction",
+     "source": "publisher"
+    }
+   ]
+  },
+  "10.18653/v1/n19-1423": {
+   "DOI": "10.18653/v1/N19-1423",
+   "title": [
+    "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+   ],
+   "author": [
+    {
+     "given": "Jafenquil",
+     "family": "Dadunos"
+    },
+    {
+     "given": "Maralo",
+     "family": "Catorfen"
+    },
+    {
+     "given": "Karidal",
+     "family": "Labexcor"
+    },
+    {
+     "given": "Kazodun",
+     "family": "Tavenbri"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2019
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics"
+   ],
+   "type": "proceedings-article"
+  },
+  "10.1145/3448250": {
+   "DOI": "10.1145/3448250",
+   "title": [
+    "Deep learning for AI"
+   ],
+   "author": [
+    {
+     "given": "Yacorlun",
+     "family": "Baosven"
+    },
+    {
+     "given": "Yacorbex",
+     "family": "Lavencor"
+    },
+    {
+     "given": "Gatenos",
+     "family": "Hamello"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2021,
+      6,
+      21
+     ]
+    ]
+   },
+   "container-title": [
+    "Communications of the ACM"
+   ],
+   "type": "journal-article"
+  },
+  "10.5555/unrelated.1": {
+   "DOI": "10.5555/unrelated.1",
+   "title": [
+    "A gentle introduction to quantum computing for engineers"
+   ],
+   "author": [
+    {
+     "given": "Javencor",
+     "family": "Dakalun"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2019
+     ]
+    ]
+   },
+   "container-title": [
+    "Engineering Education Review"
+   ],
+   "type": "journal-article"
+  }
+ },
+ "crossref_queries": [
+  {
+   "contains": "deep residual",
+   "dois": [
+    "10.1109/cvpr.2016.90"
+   ]
+  },
+  {
+   "contains": "mastering the game of go",
+   "dois": [
+    "10.1038/nature16961"
+   ]
+  },
+  {
+   "contains": "stimulus-triggered",
+   "dois": [
+    "10.1038/nature12968"
+   ]
+  },
+  {
+   "contains": "bert",
+   "dois": [
+    "10.18653/v1/n19-1423"
+   ]
+  },
+  {
+   "contains": "ileal",
+   "dois": [
+    "10.1016/s0140-6736(97)11096-0"
+   ]
+  },
+  {
+   "contains": "deep learning",
+   "dois": [
+    "10.1038/nature14539",
+    "10.1145/3448250"
+   ]
+  },
+  {
+   "contains": "",
+   "dois": [
+    "10.5555/unrelated.1"
+   ]
+  }
+ ],
+ "openalex_works": {
+  "kaplan": {
+   "id": "https://openalex.org/W3001279689",
+   "doi": "https://doi.org/10.48550/arxiv.2001.08361",
+   "display_name": "Scaling Laws for Neural Language Models",
+   "publication_year": 2020,
+   "type": "preprint",
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv (Cornell University)"
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5001",
+      "display_name": "Jasamar Kalunlun"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5002",
+      "display_name": "Sasalo Mamelfen"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5003",
+      "display_name": "Taraquil Haosven"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5004",
+      "display_name": "Taraquil B. Bazodal"
+     },
+     "institutions": []
+    }
+   ],
+   "locations": [
+    {
+     "landing_page_url": "http://arxiv.org/abs/2001.08361"
+    }
+   ]
+  },
+  "bert": {
+   "id": "https://openalex.org/W2896457183",
+   "doi": "https://doi.org/10.48550/arxiv.1810.04805",
+   "display_name": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "publication_year": 2018,
+   "type": "preprint",
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv (Cornell University)"
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5011",
+      "display_name": "Jafenquil Dadunos"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5012",
+      "display_name": "Maralo Catorfen"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5013",
+      "display_name": "Karidal Labexcor"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5014",
+      "display_name": "Kazodun Tavenbri"
+     },
+     "institutions": []
+    }
+   ],
+   "locations": [
+    {
+     "landing_page_url": "https://arxiv.org/abs/1810.04805"
+    }
+   ]
+  },
+  "attention": {
+   "id": "https://openalex.org/W2626778328",
+   "doi": null,
+   "display_name": "Attention Is All You Need",
+   "publication_year": 2017,
+   "type": "preprint",
+   "is_retracted": false,
+   "primary_location": {
+    "source": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5021",
+      "display_name": "Aatorphi Vanora"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5022",
+      "display_name": "Namarquil Satorlo"
+     },
+     "institutions": []
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5023",
+      "display_name": "Navenmar Paduncor"
+     },
+     "institutions": []
+    }
+   ],
+   "locations": []
+  }
+ },
+ "openalex_search": [
+  {
+   "contains": "scaling laws",
+   "work": "kaplan"
+  },
+  {
+   "contains": "attention is all you need",
+   "work": "attention"
+  }
+ ],
+ "openalex_dois": {
+  "10.48550/arxiv.2001.08361": "kaplan",
+  "10.48550/arxiv.1810.04805": "bert"
+ },
+ "s2_match": [
+  {
+   "contains": "generative adversarial",
+   "paper": {
+    "paperId": "54e325aee6b2d476bbbb88615ac15e251c6e8214",
+    "externalIds": {
+     "ArXiv": "1406.2661",
+     "DBLP": "conf/nips/SyntheticGan14"
+    },
+    "url": "https://www.semanticscholar.org/paper/54e325aee6b2d476bbbb88615ac15e251c6e8214",
+    "title": "Generative Adversarial Nets",
+    "venue": "Neural Information Processing Systems",
+    "year": 2014,
+    "authors": [
+     {
+      "authorId": "90000007",
+      "name": "Iamelquil J. Ganosa"
+     },
+     {
+      "authorId": "90000002",
+      "name": "Jacorbex Pamarquil"
+     },
+     {
+      "authorId": "90000008",
+      "name": "Mamelgar Mabexbex"
+     },
+     {
+      "authorId": "90000004",
+      "name": "Balundun Xu"
+     },
+     {
+      "authorId": "90000001",
+      "name": "Damarri Wazogar"
+     },
+     {
+      "authorId": "90000015",
+      "name": "Saquilfen Oanophi"
+     },
+     {
+      "authorId": "90000012",
+      "name": "Aamelbex C. Cabrifen"
+     },
+     {
+      "authorId": "90000011",
+      "name": "Yacorlun Baosven"
+     }
+    ]
+   }
+  },
+  {
+   "contains": "scaling laws",
+   "paper": {
+    "paperId": "e6c561d02500b2596a230b341a8eb8b921ca5bf2",
+    "externalIds": {
+     "ArXiv": "2001.08361"
+    },
+    "url": "https://www.semanticscholar.org/paper/e6c561d02500b2596a230b341a8eb8b921ca5bf2",
+    "title": "Scaling Laws for Neural Language Models",
+    "venue": "arXiv.org",
+    "year": 2020,
+    "authors": [
+     {
+      "authorId": "1",
+      "name": "Jasamar Kalunlun"
+     },
+     {
+      "authorId": "2",
+      "name": "Sasalo Mamelfen"
+     },
+     {
+      "authorId": "3",
+      "name": "T. Haosven"
+     },
+     {
+      "authorId": "4",
+      "name": "Taraquil B. Bazodal"
+     }
+    ]
+   }
+  },
+  {
+   "contains": "attention is all you need",
+   "fixture": "s2_paper_search_match.json"
+  }
+ ],
+ "cases": [
+  {
+   "label": "verified, APA with DOI",
+   "expected": "verified",
+   "ref": "Lavencor, Y., Baosven, Y., & Hamello, G. (2015). Deep learning. Nature, 521(7553), 436-444. https://doi.org/10.1038/nature14539"
+  },
+  {
+   "label": "verified, IEEE conference",
+   "expected": "verified",
+   "ref": "[3] K. He, X. Zabexsa, S. Ragarlun, and J. Sabrino, \"Deep residual learning for image recognition,\" in Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR), 2016, pp. 770-778."
+  },
+  {
+   "label": "verified, APA et al.",
+   "expected": "verified",
+   "ref": "Sarifen, D., Habrisa, A., Magarcor, C. J., et al. (2016). Mastering the game of Go with deep neural networks and tree search. Nature, 529(7587), 484-489."
+  },
+  {
+   "label": "verified, Vancouver",
+   "expected": "verified",
+   "ref": "He K, Zabexsa X, Ragarlun S, Sabrino J. Deep residual learning for image recognition. CVPR. 2016:770-8."
+  },
+  {
+   "label": "verified, only Semantic Scholar has it",
+   "expected": "verified",
+   "ref": "I. Ganosa, J. Pamarquil, M. Mabexbex, B. Xu, D. Wazogar, S. Oanophi, A. Cabrifen, and Y. Baosven, \"Generative adversarial nets,\" in Advances in Neural Information Processing Systems, 2014."
+  },
+  {
+   "label": "verified, MLA; OpenAlex preprint, published per Semantic Scholar",
+   "expected": "verified",
+   "ref": "Vanora, Aatorphi, et al. \"Attention Is All You Need.\" Advances in Neural Information Processing Systems, 2017."
+  },
+  {
+   "label": "verified, bare DOI",
+   "expected": "verified",
+   "ref": "https://doi.org/10.1038/nature14236"
+  },
+  {
+   "label": "verified, arXiv id with a published version",
+   "expected": "verified",
+   "ref": "Dadunos, J., Catorfen, M.-W., Labexcor, K., & Tavenbri, K. (2018). BERT: Pre-training of deep bidirectional transformers for language understanding. arXiv:1810.04805."
+  },
+  {
+   "label": "wrong year",
+   "expected": "metadata_mismatch",
+   "fields": [
+    "year"
+   ],
+   "ref": "Lavencor, Y., Baosven, Y., & Hamello, G. (2016). Deep learning. Nature, 521, 436-444."
+  },
+  {
+   "label": "wrong venue",
+   "expected": "metadata_mismatch",
+   "fields": [
+    "venue"
+   ],
+   "ref": "He, K., Zabexsa, X., Ragarlun, S., & Sabrino, J. (2016). Deep residual learning for image recognition. Nature, 529, 1-9."
+  },
+  {
+   "label": "partial author list",
+   "expected": "metadata_mismatch",
+   "fields": [
+    "authors"
+   ],
+   "ref": "Sarifen, D., Habrisa, A., & Gaphiphi, A. (2016). Mastering the game of Go with deep neural networks and tree search. Nature, 529(7587), 484-489."
+  },
+  {
+   "label": "wrong first author",
+   "expected": "metadata_mismatch",
+   "fields": [
+    "first_author"
+   ],
+   "ref": "Hamello, G., Lavencor, Y., & Baosven, Y. (2015). Deep learning. Nature, 521, 436-444."
+  },
+  {
+   "label": "DOI points to a different paper",
+   "expected": "metadata_mismatch",
+   "fields": [
+    "doi"
+   ],
+   "ref": "He, K., Zabexsa, X., Ragarlun, S., & Sabrino, J. (2016). Deep residual learning for image recognition. CVPR. https://doi.org/10.1038/nature14539"
+  },
+  {
+   "label": "title typo",
+   "expected": "metadata_mismatch",
+   "fields": [
+    "title"
+   ],
+   "ref": "Sarifen, D., Habrisa, A., Magarcor, C. J., et al. (2016). Mastering the game of Go with deep neural network and tree search. Nature, 529, 484-489."
+  },
+  {
+   "label": "fabricated, APA",
+   "expected": "not_found",
+   "ref": "Nadalno, T., & Smith, J. (2021). Quantum graph transformers for low-resource Vietnamese poetry generation. Nature Machine Intelligence, 3(4), 211-220."
+  },
+  {
+   "label": "fabricated, IEEE",
+   "expected": "not_found",
+   "ref": "[7] L. Tacoros and P. Garcia, \"Self-supervised federated diffusion for protein origami,\" in Proc. ICML, 2022, pp. 1-10."
+  },
+  {
+   "label": "fabricated with a fake DOI",
+   "expected": "not_found",
+   "ref": "Smith, A. (2020). Neural ODEs for climate tipping points. Science, 368, 1-5. https://doi.org/10.1126/science.fake12345"
+  },
+  {
+   "label": "fabricated title under real authors",
+   "expected": "not_found",
+   "ref": "Lavencor, Y., & Baosven, Y. (2015). Deep learning for symbolic reasoning. Nature, 521, 1-9."
+  },
+  {
+   "label": "retracted, Vancouver with DOI",
+   "expected": "retracted",
+   "ref": "Wagarzo AJ, Mavenlo SH, Aanosa A, et al. Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children. Lancet. 1998;351(9103):637-641. doi:10.1016/S0140-6736(97)11096-0"
+  },
+  {
+   "label": "retracted, no DOI",
+   "expected": "retracted",
+   "ref": "Oakafen H, Wamarno T, Sarimar Y, et al. Stimulus-triggered fate conversion of somatic cells into pluripotency. Nature. 2014;505(7485):641-647."
+  },
+  {
+   "label": "retracted outranks a wrong year",
+   "expected": "retracted",
+   "fields": [
+    "year"
+   ],
+   "ref": "Wagarzo AJ, Mavenlo SH, Aanosa A, et al. Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children. Lancet. 1999;351(9103):637-641. doi:10.1016/S0140-6736(97)11096-0"
+  },
+  {
+   "label": "preprint only, title",
+   "expected": "preprint_only",
+   "ref": "Kalunlun, J., Mamelfen, S., Haosven, T., et al. (2020). Scaling laws for neural language models. arXiv preprint."
+  },
+  {
+   "label": "preprint only, arXiv id",
+   "expected": "preprint_only",
+   "ref": "Kalunlun, J., et al. (2020). Scaling laws for neural language models. arXiv:2001.08361."
+  },
+  {
+   "label": "unreadable without a DOI",
+   "expected": "unresolved",
+   "ref": "Nadalno 2019 slides from class lecture week three on transformers"
+  }
+ ]
+}

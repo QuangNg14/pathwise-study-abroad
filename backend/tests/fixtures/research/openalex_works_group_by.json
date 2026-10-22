@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "count": 5550,
+  "page": 1,
+  "per_page": 50,
+  "groups_count": 50
+ },
+ "results": [],
+ "group_by": [
+  {
+   "key": "https://openalex.org/A9000000017",
+   "key_display_name": "Pabexka S. Yu",
+   "count": 143
+  },
+  {
+   "key": "https://openalex.org/A9000000025",
+   "key_display_name": "Haphibex Tadalvel",
+   "count": 64
+  },
+  {
+   "key": "https://openalex.org/A9000000030",
+   "key_display_name": "Xariri Lavelbex",
+   "count": 62
+  },
+  {
+   "key": "https://openalex.org/A9000000015",
+   "key_display_name": "Jasafen Li",
+   "count": 49
+  },
+  {
+   "key": "https://openalex.org/A9000000007",
+   "key_display_name": "Waosra Ju",
+   "count": 41
+  },
+  {
+   "key": "https://openalex.org/A9000000006",
+   "key_display_name": "Saphira Waphiquil",
+   "count": 40
+  },
+  {
+   "key": "https://openalex.org/A9000000010",
+   "key_display_name": "Caossa Zabexsa",
+   "count": 40
+  },
+  {
+   "key": "https://openalex.org/A9000000004",
+   "key_display_name": "Cavenquil Yaphika",
+   "count": 36
+  }
+ ]
+}

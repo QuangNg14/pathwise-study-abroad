@@ -1,0 +1,45 @@
+services:
+  # ── FastAPI backend ──────────────────────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    command: uv run uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app  # live reload — mounts source into container
+    env_file:
+      - ./backend/.env
+    restart: unless-stopped
+
+  # ── Throwaway Postgres for scripts/verify (integration tests, migration round trip) ──
+  # Same image as production's extensions (pgvector). Profile-gated so `docker compose up`
+  # does not start it; host port 54329 avoids clashing with a locally installed Postgres.
+  postgres-test:
+    image: pgvector/pgvector:pg16
+    profiles: ["test"]
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: resume_ai_test
+    ports:
+      - "54329:5432"
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d resume_ai_test"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+
+  # ── Tectonic LaTeX compiler sidecar ─────────────────────────────────────────
+  # Exposes a minimal HTTP API: POST /compile (text/plain .tex) → PDF bytes
+  # Optional: the backend image bundles the tectonic binary. The sidecar is only
+  # used when tectonic is not on PATH and the backend has
+  # TECTONIC_SIDECAR_URL=http://tectonic:8001/compile set.
+  # tectonic:
+  #   build: ./sidecar/tectonic
+  #   ports:
+  #     - "8001:8001"
+  #   restart: unless-stopped

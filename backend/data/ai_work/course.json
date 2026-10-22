@@ -1,0 +1,170 @@
+{
+  "track": {
+    "slug": "ai-work",
+    "title": "AI@Work: AI cho công việc hằng ngày",
+    "description": "Dùng AI cho email, tài liệu, bảng tính và nghiên cứu một cách an toàn và có kiểm chứng. Use AI for everyday study and work, with verification and good data hygiene.",
+    "icon": null,
+    "order": 70,
+    "career_track": "ai_work"
+  },
+  "modules": [
+    {
+      "slug": "ai-work-starter",
+      "title": "Khởi động 7 ngày (7-day starter)",
+      "description": "Miễn phí. Mỗi ngày 10-15 phút: AI giỏi gì, dở gì, cách viết prompt, kiểm chứng, email, đọc tài liệu, bảng tính và quyền riêng tư.",
+      "is_free": true,
+      "lessons": [
+        {"slug": "aiw-d1-ai-gioi-gi-do-gi", "title": "Ngày 1: AI giỏi gì, dở gì", "minutes": 10, "file": "lessons/d1-ai-gioi-gi-do-gi.md"},
+        {"slug": "aiw-d2-cong-thuc-prompt", "title": "Ngày 2: Công thức prompt 6 phần", "minutes": 12, "file": "lessons/d2-cong-thuc-prompt.md"},
+        {"slug": "aiw-d3-kiem-chung", "title": "Ngày 3: Kiểm chứng trước khi tin", "minutes": 12, "file": "lessons/d3-kiem-chung.md"},
+        {"slug": "aiw-d4-email-tai-lieu", "title": "Ngày 4: Email và tài liệu", "minutes": 12, "file": "lessons/d4-email-tai-lieu.md"},
+        {"slug": "aiw-d5-doc-nhanh-hoc-sau", "title": "Ngày 5: Đọc nhanh, học sâu", "minutes": 10, "file": "lessons/d5-doc-nhanh-hoc-sau.md"},
+        {"slug": "aiw-d6-bang-tinh", "title": "Ngày 6: Bảng tính và số liệu", "minutes": 12, "file": "lessons/d6-bang-tinh.md"},
+        {"slug": "aiw-d7-quyen-rieng-tu", "title": "Ngày 7: Quyền riêng tư và quy định", "minutes": 12, "file": "lessons/d7-quyen-rieng-tu.md"}
+      ]
+    },
+    {
+      "slug": "ai-work-w1-foundations",
+      "title": "Tuần 1: Nền tảng và kỹ thuật prompt",
+      "description": "Mô hình ngôn ngữ hoạt động thế nào, các mẫu prompt và cách quản lý ngữ cảnh. Foundations and prompt patterns.",
+      "is_free": false,
+      "lessons": [
+        {"slug": "aiw-w1-llm-hoat-dong", "title": "Mô hình ngôn ngữ hoạt động thế nào", "minutes": 15, "file": "lessons/w1-llm-hoat-dong.md"},
+        {"slug": "aiw-w1-mau-prompt", "title": "Các mẫu prompt: ví dụ mẫu, từng bước, phê bình và sửa", "minutes": 20, "file": "lessons/w1-mau-prompt.md"},
+        {"slug": "aiw-w1-ngu-canh-tep", "title": "Ngữ cảnh, giới hạn độ dài và làm việc với tệp", "minutes": 15, "file": "lessons/w1-ngu-canh-tep.md"}
+      ]
+    },
+    {
+      "slug": "ai-work-w2-communication",
+      "title": "Tuần 2: Giao tiếp và tài liệu",
+      "description": "Biên bản họp, báo cáo cho người đọc bận rộn, dịch Việt-Anh có kiểm soát. Communication and documents.",
+      "is_free": false,
+      "lessons": [
+        {"slug": "aiw-w2-bien-ban-hop", "title": "Từ ghi chú cuộc họp đến việc cần làm", "minutes": 15, "file": "lessons/w2-bien-ban-hop.md"},
+        {"slug": "aiw-w2-bao-cao-lanh-dao", "title": "Viết lại báo cáo cho người đọc bận rộn", "minutes": 15, "file": "lessons/w2-bao-cao-lanh-dao.md"},
+        {"slug": "aiw-w2-dich-thuat", "title": "Dịch Việt-Anh có kiểm soát thuật ngữ và giọng văn", "minutes": 15, "file": "lessons/w2-dich-thuat.md"}
+      ]
+    },
+    {
+      "slug": "ai-work-w3-research-data",
+      "title": "Tuần 3: Nghiên cứu, học tập và dữ liệu",
+      "description": "Quét tài liệu có kiểm tra trích dẫn, phân tích bảng tính, đọc hiểu SQL. Research, learning and data.",
+      "is_free": false,
+      "lessons": [
+        {"slug": "aiw-w3-quet-tai-lieu", "title": "Quét tài liệu nghiên cứu và kiểm tra trích dẫn", "minutes": 20, "file": "lessons/w3-quet-tai-lieu.md"},
+        {"slug": "aiw-w3-phan-tich-bang-tinh", "title": "Phân tích bảng tính và biểu đồ có kiểm chứng", "minutes": 15, "file": "lessons/w3-phan-tich-bang-tinh.md"},
+        {"slug": "aiw-w3-doc-sql", "title": "Đọc hiểu SQL và công thức với AI", "minutes": 15, "file": "lessons/w3-doc-sql.md"}
+      ]
+    },
+    {
+      "slug": "ai-work-w4-workflows",
+      "title": "Tuần 4: Quy trình và tự động hóa",
+      "description": "Mẫu prompt tái sử dụng, tự động hóa đơn giản và bài capstone. Workflows, automation and the capstone.",
+      "is_free": false,
+      "lessons": [
+        {"slug": "aiw-w4-mau-tai-su-dung", "title": "Mẫu prompt tái sử dụng và trợ lý tùy chỉnh", "minutes": 15, "file": "lessons/w4-mau-tai-su-dung.md"},
+        {"slug": "aiw-w4-tu-dong-hoa", "title": "Tự động hóa đơn giản: khi nào nên và không nên", "minutes": 15, "file": "lessons/w4-tu-dong-hoa.md"},
+        {"slug": "aiw-w4-capstone", "title": "Capstone: hệ thống hóa một việc lặp lại hằng tuần", "minutes": 20, "file": "lessons/w4-capstone.md"}
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "key": "d1-spot-errors",
+      "module": "ai-work-starter",
+      "title": "Lab ngày 1: Tìm 3 lỗi trong câu trả lời của AI",
+      "difficulty": "easy",
+      "rubric_id": "ai_work_lab",
+      "file": "labs/d1-spot-errors.md",
+      "hints": [
+        "Cộng lại từng con số và tính lại ngày kết thúc từ ghi chú gốc.",
+        "Một câu trích dẫn số liệu mà không nêu nguồn cụ thể là câu chưa kiểm chứng được."
+      ]
+    },
+    {
+      "key": "d3-citation-check",
+      "module": "ai-work-starter",
+      "title": "Lab ngày 3: Kiểm chứng danh sách tài liệu do AI tạo",
+      "difficulty": "medium",
+      "rubric_id": "ai_work_lab",
+      "file": "labs/d3-citation-check.md",
+      "hints": [
+        "Tra tên bài trong ngoặc kép, rồi đối chiếu tác giả, năm và nơi đăng với bản gốc.",
+        "Không tìm thấy ở hai nguồn độc lập thì coi như không tồn tại.",
+        "Hỏi lại chính trợ lý AI không phải là kiểm chứng."
+      ]
+    },
+    {
+      "key": "d4-email-from-notes",
+      "module": "ai-work-starter",
+      "title": "Lab ngày 4: Biến ghi chú thành email chuyên nghiệp",
+      "difficulty": "easy",
+      "rubric_id": "ai_work_lab",
+      "file": "labs/d4-email-from-notes.md",
+      "hints": [
+        "Thêm ràng buộc: không thêm thông tin ngoài ghi chú.",
+        "So từng dòng ghi chú với email: giờ, địa điểm, hạn đăng ký, đồ cần mang."
+      ]
+    },
+    {
+      "key": "d7-ai-rules-card",
+      "module": "ai-work-starter",
+      "title": "Lab ngày 7: Thẻ quy tắc AI của tôi",
+      "difficulty": "easy",
+      "rubric_id": "ai_work_lab",
+      "file": "labs/d7-ai-rules-card.md",
+      "hints": [
+        "Bắt đầu từ quy định của trường hoặc công ty, rồi mới đến thói quen cá nhân.",
+        "Một quy tắc tốt cụ thể đến mức người khác làm theo được."
+      ]
+    },
+    {
+      "key": "w1-critique-loop",
+      "module": "ai-work-w1-foundations",
+      "title": "Lab tuần 1: Vòng lặp phê bình và sửa",
+      "difficulty": "medium",
+      "rubric_id": "ai_work_lab",
+      "file": "labs/w1-critique-loop.md",
+      "hints": [
+        "Viết tiêu chí trước khi đọc bản nháp đầu tiên.",
+        "Ghi lại chỗ AI tự chấm quá cao so với tiêu chí của bạn."
+      ]
+    },
+    {
+      "key": "w2-meeting-minutes",
+      "module": "ai-work-w2-communication",
+      "title": "Lab tuần 2: Từ bản ghi cuộc họp đến biên bản",
+      "difficulty": "medium",
+      "rubric_id": "ai_work_lab",
+      "file": "labs/w2-meeting-minutes.md",
+      "hints": [
+        "Một ý kiến chưa được chốt không phải là quyết định.",
+        "Nếu bản ghi không nêu hạn, biên bản phải ghi Chưa rõ."
+      ]
+    },
+    {
+      "key": "w3-spreadsheet-insight",
+      "module": "ai-work-w3-research-data",
+      "title": "Lab tuần 3: Một insight từ bảng tính, có kiểm chứng",
+      "difficulty": "medium",
+      "rubric_id": "ai_work_lab",
+      "file": "labs/w3-spreadsheet-insight.md",
+      "hints": [
+        "Kiểm tra từng dòng có định dạng khác thường trước khi cộng.",
+        "Một giá trị bất thường cần được hỏi lại nguồn, không tự đoán."
+      ]
+    },
+    {
+      "key": "w4-capstone",
+      "module": "ai-work-w4-workflows",
+      "title": "Lab tuần 4: Capstone hệ thống hóa một việc lặp lại",
+      "difficulty": "hard",
+      "rubric_id": "ai_work_lab",
+      "file": "labs/w4-capstone.md",
+      "hints": [
+        "Đo thời gian thật qua ít nhất hai lần chạy, không ước lượng.",
+        "Nêu rõ điều chưa hiệu quả cũng được tính điểm ở phần rút kinh nghiệm."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "offset": 0,
+  "limit": 3,
+  "totalFound": 2,
+  "content": [
+    {
+      "id": "100000000000001",
+      "name": "Research Nurse - Part-time",
+      "uuid": "00000000-0000-4000-8000-000000000031",
+      "jobAdId": "00000000-0000-4000-8000-000000000041",
+      "defaultJobAd": true,
+      "refNumber": "REF0001",
+      "company": {
+        "identifier": "AcmeCorp",
+        "name": "Acme Corp"
+      },
+      "releasedDate": "2026-10-02T15:13:57.081Z",
+      "location": {
+        "city": "Springfield",
+        "region": "XX",
+        "country": "us",
+        "remote": false,
+        "hybrid": false,
+        "latitude": "0.0",
+        "longitude": "0.0",
+        "fullLocation": "Springfield, XX, United States"
+      },
+      "industry": {
+        "id": "research",
+        "label": "Research"
+      },
+      "department": {
+        "id": "1000",
+        "label": "Clinical"
+      },
+      "function": {
+        "id": "other",
+        "label": "Other"
+      },
+      "typeOfEmployment": {
+        "id": "part-time",
+        "label": "Part-time"
+      },
+      "experienceLevel": {
+        "id": "mid_senior_level",
+        "label": "Mid-Senior Level"
+      },
+      "customField": [
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "us",
+          "valueLabel": "United States"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/AcmeCorp/postings/100000000000001",
+      "language": {
+        "code": "en",
+        "label": "English",
+        "labelNative": "English (US)"
+      }
+    },
+    {
+      "id": "100000000000002",
+      "name": "Research Coordinator",
+      "uuid": "00000000-0000-4000-8000-000000000032",
+      "jobAdId": "00000000-0000-4000-8000-000000000042",
+      "defaultJobAd": true,
+      "refNumber": "REF0002",
+      "company": {
+        "identifier": "AcmeCorp",
+        "name": "Acme Corp"
+      },
+      "releasedDate": "2026-10-02T15:13:07.417Z",
+      "location": {
+        "city": "Shelbyville",
+        "region": "XX",
+        "country": "us",
+        "remote": false,
+        "hybrid": false,
+        "latitude": "0.0",
+        "longitude": "0.0",
+        "fullLocation": "Shelbyville, XX, United States"
+      },
+      "industry": {
+        "id": "research",
+        "label": "Research"
+      },
+      "department": {
+        "id": "1000",
+        "label": "Clinical"
+      },
+      "function": {
+        "id": "research",
+        "label": "Research"
+      },
+      "typeOfEmployment": {
+        "id": "permanent",
+        "label": "Full-time"
+      },
+      "experienceLevel": {
+        "id": "associate",
+        "label": "Associate"
+      },
+      "customField": [
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "us",
+          "valueLabel": "United States"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/AcmeCorp/postings/100000000000002",
+      "language": {
+        "code": "en",
+        "label": "English",
+        "labelNative": "English (US)"
+      }
+    }
+  ]
+}
