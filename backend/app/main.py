@@ -52,6 +52,15 @@ async def lifespan(app: FastAPI) -> AsyncGenerator[None, None]:
         settings.allowed_origins,
     )
 
+    if (
+        settings.environment not in {"development", "test"}
+        and settings.rate_limit_storage_uri == "memory://"
+    ):
+        logger.warning(
+            "Rate limits are counted per process, so every limit is multiplied by the number "
+            "of workers. Set RATE_LIMIT_STORAGE_URI to a shared Redis."
+        )
+
     # ── Sentry (error tracking in production) ─────────────────────────────────
     if settings.sentry_dsn:
         try:

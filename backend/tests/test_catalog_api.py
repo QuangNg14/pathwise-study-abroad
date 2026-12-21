@@ -1,7 +1,7 @@
 """Public catalog serves only verified rows; admin curation is role-gated. DB-free."""
 
 import uuid
-from datetime import UTC, date, datetime
+from datetime import UTC, date, datetime, timedelta
 from unittest.mock import AsyncMock, MagicMock
 
 import pytest
@@ -242,7 +242,8 @@ async def test_programs_and_institutions_endpoints(client) -> None:
 
 
 async def test_calendar_endpoint_and_public_ics(client) -> None:
-    rows = [_scholarship()]
+    # These endpoints filter by the current date, so a fixed deadline would expire.
+    rows = [_scholarship(next_deadline=date.today() + timedelta(days=30))]
     _db(_scalars(rows), _tuples([]), _scalars([]))
     resp = await client.get("/catalog/calendar")
     assert resp.status_code == 200

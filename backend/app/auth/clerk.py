@@ -137,10 +137,15 @@ async def get_current_user(
             # users.email is unique, so a blank email would let only one account ever sign up.
             logger.error(
                 "Session token has no email claim clerk_id=%s; add "
-                '{"email": "{{user.primary_email_address}}"} to the Clerk session token',
+                '{"email": "{{user.primary_email_address}}", '
+                '"email_verified": "{{user.email_verified}}"} to the Clerk session token',
                 clerk_id,
             )
             raise HTTPException(status_code=401, detail="Session token missing email claim")
+        # Email decides account relinking and ADMIN_EMAILS access, so it must be proven.
+        if str(payload.get("email_verified")).lower() == "false":
+            logger.warning("Rejected unverified email for clerk_id=%s", clerk_id)
+            raise HTTPException(status_code=401, detail="Verify your email address, then sign in.")
         user = await _link_or_create_user(db, clerk_id, email, client_ip(request))
 
     await _expire_tier_if_due(user, db)
