@@ -62,6 +62,19 @@ async def test_missing_email_claim_is_rejected_without_writing() -> None:
     db.commit.assert_not_awaited()
 
 
+@pytest.mark.parametrize("claim", [False, "false"])
+async def test_unverified_email_cannot_relink_or_create_an_account(claim: object) -> None:
+    db = _db(None)
+    with pytest.raises(HTTPException) as exc:
+        await _resolve(
+            db, {"sub": "user_new", "email": "owner@example.com", "email_verified": claim}
+        )
+    assert exc.value.status_code == 401
+    assert db.execute.await_count == 1
+    db.add.assert_not_called()
+    db.commit.assert_not_awaited()
+
+
 async def test_new_identity_creates_user_and_signup_bonus() -> None:
     db = _db(None, None)
 

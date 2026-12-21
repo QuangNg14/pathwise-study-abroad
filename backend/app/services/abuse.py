@@ -29,8 +29,6 @@ from limits import (
     RateLimitItemPerMinute,
     RateLimitItemPerSecond,
 )
-from limits.storage import storage_from_string
-from limits.strategies import FixedWindowRateLimiter
 from sqlalchemy import or_, select, text
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -42,6 +40,7 @@ from app.config import Settings, get_settings
 from app.models.abuse import AbuseBan
 from app.models.user import PRO_TIERS
 from app.models.user_role import Role
+from app.rate_limit import FallbackLimiter
 from app.utils.client_ip import client_ip_from_scope
 
 logger = logging.getLogger("app.abuse")
@@ -442,9 +441,7 @@ class AbuseGuard:
 
     def reset(self) -> None:
         """Drop all in-process state (counters, strikes, ban snapshot)."""
-        self._limiter = FixedWindowRateLimiter(
-            storage_from_string(get_settings().rate_limit_storage_uri)
-        )
+        self._limiter = FallbackLimiter(get_settings().rate_limit_storage_uri)
         self._strikes: dict[str, deque[float]] = {}
         self._detail_day: date | None = None
         self._detail_views: dict[str, set[str]] = {}
@@ -538,8 +535,8 @@ class AbuseGuard:
             RateLimitItemPerHour(per_hour),
         )
         for item in items:
-            if not self._limiter.hit(item, "abuse", subject):
-                reset_at = self._limiter.get_window_stats(item, "abuse", subject).reset_time
+            reset_at = self._limiter.hit(item, "abuse", subject)
+            if reset_at is not None:
                 return max(1, math.ceil(reset_at - time.time()))
         return None
 

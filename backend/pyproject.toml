@@ -28,6 +28,7 @@ dependencies = [
     "sentry-sdk[fastapi]>=2.0.0",
     "python-json-logger>=3.0.0",
     "slowapi>=0.1.9",
+    "redis>=5.0.0",
     "azure-storage-blob>=12.31.0",
     "azure-identity>=1.26.0",
     "pyyaml>=6.0",
